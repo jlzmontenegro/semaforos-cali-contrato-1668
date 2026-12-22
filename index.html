@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>La cadena del contrato 1668-2026 · Red semafórica de Cali</title>
+<meta name="description" content="Quién contrata a quién en el contrato 1668-2026 de la red semafórica de Cali: Distrito, Enruta, ESU y Unión Eléctrica. Cifras, cronología, Otrosí No. 1 y fuentes públicas.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="La cadena del contrato 1668-2026 · Red semafórica de Cali">
+<meta property="og:description" content="Quién contrata a quién en el contrato 1668-2026 de la red semafórica de Cali: Distrito, Enruta, ESU y Unión Eléctrica. Cifras, cronología, Otrosí No. 1 y fuentes públicas.">
+<meta name="twitter:card" content="summary">
+</head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: un expediente que baja por la cadena. Cada eslabón es una ficha; entre ficha y ficha, el contrato que los une. */
+:root {
+  --paper: #f3f5f7;
+  --card: #ffffff;
+  --ink: #17212b;
+  --muted: #56626e;
+  --rule: #d5dce3;
+  --soft: #e8edf2;
+  --dist: #2a5b96;
+  --enr: #0d7f66;
+  --esu: #a8690f;
+  --ue: #8a3560;
+  --alert: #b8322a;
+  --alert-bg: #fbecea;
+  --ink-on-accent: #ffffff;
+  --display: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0f141a; --card: #171e26; --ink: #e5ebf1; --muted: #9ba8b5; --rule: #2b3540; --soft: #1e2731;
+    --dist: #79a7e6; --enr: #44c3a1; --esu: #e3a647; --ue: #d982ad; --alert: #f07a6e; --alert-bg: #2e1a19;
+    --ink-on-accent: #0f141a; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0f141a; --card: #171e26; --ink: #e5ebf1; --muted: #9ba8b5; --rule: #2b3540; --soft: #1e2731;
+  --dist: #79a7e6; --enr: #44c3a1; --esu: #e3a647; --ue: #d982ad; --alert: #f07a6e; --alert-bg: #2e1a19;
+  --ink-on-accent: #0f141a; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.55;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 1120px; margin: 0 auto; padding-block: 28px 64px; display: grid; gap: 56px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; letter-spacing: .01em; text-wrap: balance; margin: 0; line-height: 1.05; }
+h1 { font-size: clamp(2.3rem, 6vw, 3.6rem); }
+h2 { font-size: clamp(1.7rem, 4vw, 2.3rem); }
+h3 { font-size: 1.35rem; }
+p { margin: 0; }
+a { color: inherit; }
+.kicker { font-family: var(--mono); font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.lead { font-size: 1.12rem; max-width: 68ch; }
+.muted { color: var(--muted); }
+.mono, .num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+section { display: grid; gap: 20px; min-width: 0; }
+.sec-head { display: grid; gap: 8px; max-width: 72ch; }
+.src {
+  display: inline-block; font-family: var(--mono); font-size: .7rem; line-height: 1.3; padding: 1px 6px; margin-left: 3px;
+  border: 1px solid var(--rule); border-radius: 4px; color: var(--muted); text-decoration: none; white-space: nowrap; vertical-align: 1px;
+}
+.src:hover, .src:focus-visible { border-color: var(--ink); color: var(--ink); }
+:focus-visible { outline: 2px solid var(--dist); outline-offset: 2px; }
+
+/* enlaces a las pruebas en Drive */
+.wrap a.src[data-drive] { color: var(--dist); border-color: var(--dist); }
+.wrap a.src[data-drive]::after { content: " ↗"; }
+.wrap a.src[data-drive]:hover, .wrap a.src[data-drive]:focus-visible { color: var(--ink); border-color: var(--ink); }
+.sources .open { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.sources .open a { font-family: var(--mono); font-size: .78rem; padding: 2px 8px; border: 1px solid var(--dist); border-radius: 4px; color: var(--dist); text-decoration: none; }
+.sources .open a:hover, .sources .open a:focus-visible { color: var(--ink); border-color: var(--ink); }
+
+/* encabezado */
+header.top { display: grid; gap: 18px; }
+nav.toc { display: flex; flex-wrap: wrap; gap: 8px; }
+nav.toc a { font-size: .85rem; text-decoration: none; padding: 5px 10px; border-radius: 999px; background: var(--soft); }
+nav.toc a:hover { background: var(--rule); }
+.figs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; }
+.fig { background: var(--card); padding: 16px 18px; display: grid; gap: 4px; align-content: start; }
+.fig b { font-family: var(--display); font-size: 2rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.fig span { font-size: .88rem; color: var(--muted); }
+@media (max-width: 760px) { .figs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .figs { grid-template-columns: 1fr; } }
+.fig b { overflow-wrap: anywhere; }
+
+/* actores */
+.tag { display: inline-flex; align-items: center; gap: 6px; font-family: var(--mono); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; font-weight: 500; }
+.dot { width: 10px; height: 10px; border-radius: 50%; flex: none; background: var(--c, var(--muted)); }
+.c-d { --c: var(--dist); } .c-e { --c: var(--enr); } .c-s { --c: var(--esu); } .c-u { --c: var(--ue); } .c-p { --c: var(--muted); }
+
+/* la cadena */
+.chain { display: grid; gap: 0; }
+.node { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; display: grid; }
+.node-head { background: var(--c); color: var(--ink-on-accent); padding: 12px 18px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; }
+.node-head h3 { font-size: 1.6rem; }
+.node-head .id { font-family: var(--mono); font-size: .78rem; opacity: .9; }
+.node-body { padding: 16px 18px 18px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 24px; }
+.node-body > div { display: grid; gap: 4px; align-content: start; min-width: 0; }
+.lbl { font-family: var(--mono); font-size: .7rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+@media (max-width: 760px) { .node-body { grid-template-columns: 1fr; } }
+.link { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 0 14px; padding: 0 0 0 18px; }
+.link .stem { position: relative; }
+.link .stem::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 14px; width: 2px; background: var(--rule); transform: translateX(-50%); }
+.link .stem::after { content: ""; position: absolute; left: 50%; bottom: 2px; transform: translateX(-50%); border: 8px solid transparent; border-top: 11px solid var(--muted); border-bottom: 0; }
+.slip { margin: 14px 0; background: var(--card); border: 1.5px dashed var(--rule); border-radius: 10px; padding: 14px 16px; display: grid; gap: 10px; min-width: 0; }
+.slip-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; align-items: baseline; }
+.slip-top h4 { margin: 0; font-family: var(--display); font-size: 1.3rem; font-weight: 600; }
+.slip-top .amt { font-family: var(--mono); font-weight: 500; font-size: 1.05rem; }
+.slip ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: .95rem; }
+
+/* ramas: otros subcontratistas de Enruta */
+.branch { margin: 6px 0 14px 66px; display: grid; gap: 10px; min-width: 0; }
+.branch-head { font-size: .93rem; color: var(--muted); max-width: 80ch; }
+.branch-head b { color: var(--ink); }
+.branch-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 760px) { .branch { margin-left: 18px; } .branch-grid { grid-template-columns: 1fr; } }
+.mini { background: var(--card); border: 1px solid var(--rule); border-left: 4px solid var(--enr); border-radius: 10px; padding: 12px 14px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.mini h4 { margin: 0; font-family: var(--display); font-size: 1.25rem; font-weight: 600; line-height: 1.1; }
+.mini .id { display: block; font-family: var(--mono); font-size: .75rem; color: var(--muted); }
+.mini ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: .93rem; }
+
+/* la plata */
+.bar { display: flex; width: 100%; height: 56px; border-radius: 8px; overflow: hidden; border: 1px solid var(--rule); }
+.bar > div { display: flex; align-items: center; padding: 0 10px; color: var(--ink-on-accent); font-family: var(--mono); font-weight: 500; font-size: .9rem; white-space: nowrap; overflow: hidden; background: var(--c); }
+.legend { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.legend > div { display: grid; gap: 4px; align-content: start; min-width: 0; }
+.legend b { font-family: var(--mono); font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+@media (max-width: 760px) { .legend { grid-template-columns: 1fr; } }
+.money-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+@media (max-width: 900px) { .money-grid { grid-template-columns: 1fr; } }
+.panel { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 16px 18px; display: grid; gap: 12px; min-width: 0; }
+.scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+th, td { text-align: left; vertical-align: top; padding: 9px 10px; border-bottom: 1px solid var(--rule); }
+th { font-family: var(--mono); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+td.r, th.r { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr.sub td { color: var(--muted); }
+tr.tot td { font-weight: 600; }
+.caveats { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: .92rem; color: var(--muted); }
+.comp { display: grid; gap: 6px; }
+.comp-row { display: flex; justify-content: space-between; gap: 12px; font-size: .92rem; border-bottom: 1px dotted var(--rule); padding-bottom: 4px; }
+.comp-row span:last-child { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* cronología */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.filters button { font: inherit; font-size: .85rem; display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--rule); background: var(--card); color: var(--ink); cursor: pointer; }
+.filters button[aria-pressed="true"] { border-color: var(--ink); background: var(--soft); }
+.tl { display: grid; gap: 0; }
+.month { font-family: var(--display); font-size: 1.4rem; font-weight: 600; padding: 18px 0 6px; border-bottom: 1px solid var(--rule); }
+.ev { display: grid; grid-template-columns: 74px 44px minmax(0, 1fr); gap: 0 12px; padding: 10px 0; border-bottom: 1px solid var(--soft); }
+.ev .d { font-family: var(--mono); font-size: .9rem; font-weight: 500; padding-top: 1px; }
+.ev .who { display: flex; gap: 4px; padding-top: 6px; flex-wrap: wrap; align-content: start; }
+.ev.hot .t { font-weight: 500; }
+.ev.hot .d { color: var(--alert); }
+@media (max-width: 520px) { .ev { grid-template-columns: 62px 30px minmax(0, 1fr); gap: 0 8px; } }
+
+/* comparación */
+.cmp th:first-child, .cmp td:first-child { min-width: 150px; font-weight: 600; }
+.cmp td { min-width: 220px; }
+.cmp thead th { color: var(--ink); font-size: .75rem; }
+.cmp thead th .dot { display: inline-block; margin-right: 6px; vertical-align: 0; }
+.flag { color: var(--alert); font-weight: 600; }
+
+/* personas */
+.people { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 760px) { .people { grid-template-columns: 1fr; } }
+.org { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; display: grid; align-content: start; }
+.org-head { padding: 10px 16px; border-bottom: 1px solid var(--rule); display: flex; align-items: center; gap: 8px; }
+.org-head h3 { font-size: 1.25rem; }
+.org dl { margin: 0; padding: 6px 16px 14px; display: grid; gap: 10px; }
+.org dt { font-weight: 600; }
+.org dd { margin: 2px 0 0; font-size: .92rem; color: var(--muted); }
+.org dd .src { color: var(--muted); }
+
+/* puntos */
+.points { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 760px) { .points { grid-template-columns: 1fr; } }
+.point { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 14px 16px; display: grid; gap: 8px; align-content: start; }
+.point h3 { font-size: 1.2rem; }
+.point .q { font-size: .92rem; background: var(--alert-bg); color: var(--ink); padding: 8px 10px; border-radius: 6px; }
+.point .q b { color: var(--alert); font-family: var(--mono); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; display: block; margin-bottom: 2px; }
+
+/* fuentes */
+.sources { margin: 0; padding: 0; list-style: none; display: grid; gap: 0; }
+.sources li { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--rule); font-size: .92rem; scroll-margin-top: 16px; }
+.sources li:target { background: var(--soft); }
+.sources .k { font-family: var(--mono); font-weight: 500; }
+.sources a { word-break: break-word; }
+footer { font-size: .85rem; color: var(--muted); max-width: 80ch; }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+html { scroll-behavior: smooth; }
+</style>
+
+<div class="wrap">
+
+<header class="top">
+  <div class="kicker">Control político · Red semafórica de Santiago de Cali · Corte: 22 de diciembre de 2026</div>
+  <h1>La cadena del contrato 1668-2026</h1>
+  <p class="lead">La Secretaría de Movilidad contrató a Enruta para gerenciar la red semafórica por $23.743.672.363. Enruta le encargó la operación a la ESU de Medellín mediante un anexo a la alianza que ambas firmaron un día antes del contrato. La ESU, a su vez, se la encargó a Unión Eléctrica S.A. con una orden de servicio. Todo ocurrió entre el 27 de agosto y el 15 de octubre de 2026, y todo vence el 31 de diciembre. Por fuera de esa alianza, Enruta encargó la línea de atención ciudadana a SYNERJOY BPO S.A.S. y el inventario de las 523 intersecciones a GEOSOLUCIONES DAJ S.A.S., por $1.780.000.000. El 16 de diciembre, el Distrito y Enruta firmaron el Otrosí No. 1: desde entonces Enruta autoriza el gasto de la bolsa sin aprobación previa de la supervisión y fija el precio de los ítems nuevos. Cada dato de esta página remite a un documento público, citado con su número de fuente y página. Los recuadros con ↗ abren la prueba correspondiente en la carpeta de la acción popular en Google Drive.</p>
+  <div class="figs">
+    <div class="fig"><b>$23.743.672.363</b><span>valor del contrato del Distrito con Enruta <a class="src" href="#f1">F1 p. 8</a></span></div>
+    <div class="fig"><b>4 empresas</b><span>debajo de Enruta: la ESU y Unión Eléctrica en cadena; SYNERJOY y GEOSOLUCIONES por fuera de la alianza <a class="src" href="#f24">F24 p. 9</a><a class="src" href="#f25">F25 p. 10</a></span></div>
+    <div class="fig"><b>22 días</b><span>entre la firma del contrato (23 sep) y la orden a Unión Eléctrica (15 oct)</span></div>
+    <div class="fig"><b>60,2 %</b><span>del valor del contrato es lo que la ESU le encarga a Unión Eléctrica <a class="src" href="#f18">F18 p. 7</a></span></div>
+  </div>
+  <nav class="toc" aria-label="Secciones">
+    <a href="#cadena">La cadena</a><a href="#plata">La plata</a><a href="#cronologia">Cronología</a><a href="#obligaciones">Obligaciones</a><a href="#personas">Personas</a><a href="#puntos">Lo que no cuadra</a><a href="#fuentes">Fuentes</a>
+  </nav>
+</header>
+
+<!-- ============================ LA CADENA ============================ -->
+<section id="cadena">
+  <div class="sec-head">
+    <div class="kicker">1 · Quién contrata a quién</div>
+    <h2>La cadena, eslabón por eslabón</h2>
+    <p class="muted">Cada ficha es una entidad. Entre ficha y ficha está el documento que las une, con su fecha, su valor y lo que pasa al siguiente eslabón.</p>
+  </div>
+
+  <div class="chain">
+    <article class="node c-d">
+      <div class="node-head"><h3>Distrito de Santiago de Cali · Secretaría de Movilidad</h3><span class="id">NIT 890.399.011-3</span></div>
+      <div class="node-body">
+        <div><span class="lbl">Papel</span><span>Dueño de los recursos y autoridad de tránsito. Responde por la red de unas 523 intersecciones <a class="src" href="#f2">F2 p. 6</a></span></div>
+        <div><span class="lbl">Firma</span><span>Sergio Javier Moncayo Velásquez, Secretario de Movilidad y ordenador del gasto <a class="src" href="#f1">F1 p. 1</a></span></div>
+        <div><span class="lbl">Pone</span><span class="num">$23.743.672.363</span><span class="muted">CDP 3500276810 por $23.763.000.000, expedido el 5 ago 2026 <a class="src" href="#f5">F5</a><a class="src" href="#f3">F3 p. 1</a></span></div>
+      </div>
+    </article>
+
+    <div class="link"><div class="stem" aria-hidden="true"></div>
+      <div class="slip">
+        <div class="slip-top"><h4>Contrato interadministrativo 4152.010.26.1.1668-2026 · 23 sep 2026</h4><span class="amt">$23.743.672.363</span></div>
+        <ul>
+          <li>Contratación directa, justificada en la Resolución 4152.010.21.0.4353 del mismo 23 de septiembre <a class="src" href="#f8">F8</a></li>
+          <li><b>$22.110.992.363</b> son «recursos por administrar», entregados en un único desembolso; se giraron el 16 de octubre <a class="src" href="#f1">F1 pp. 8–9</a><a class="src" href="#f20">F20 p. 10</a></li>
+          <li><b>$1.632.680.000</b> son la cuota de gerencia de Enruta, pagadera cada mes <a class="src" href="#f1">F1 p. 9</a>; desde el Otrosí No. 1, en cuotas según el porcentaje de ejecución <a class="src" href="#f30">F30 cl. 4</a></li>
+          <li>Enruta puede subcontratar «sin que esto se entienda que medie una aprobación por parte de la supervisión» (cl. 21) <a class="src" href="#f1">F1 p. 19</a></li>
+          <li><b>Otrosí No. 1 (16 dic 2026):</b> Enruta autoriza el gasto de la bolsa «sin que medie aprobación previa de la supervisión ni del comité», fija el precio de los ítems no previstos e informa los subcontratos después de firmarlos <a class="src" href="#f30">F30</a><a class="src" href="#f31">F31</a></li>
+          <li>Plazo: hasta el 31 de diciembre de 2026, desde el acta de inicio <a class="src" href="#f1">F1 p. 11</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <article class="node c-e">
+      <div class="node-head"><h3>Enruta · Centro de Diagnóstico Automotor del Valle Ltda.</h3><span class="id">NIT 890.311.425-0 · Cali</span></div>
+      <div class="node-body">
+        <div><span class="lbl">Naturaleza</span><span>Sociedad de economía mixta del orden distrital, con participación estatal superior al 90 % <a class="src" href="#f14">F14 p. 1</a>; el DACP la cifra en 97,62 % <a class="src" href="#f7">F7</a></span></div>
+        <div><span class="lbl">Firma</span><span>Diana Carolina Reina Cardona, gerente y representante legal <a class="src" href="#f1">F1 p. 1</a><a class="src" href="#f17">F17 p. 17</a></span></div>
+        <div><span class="lbl">Se queda con</span><span>La cuota de gerencia ($1.632.680.000) y el 11,91 % de los ingresos de la alianza con la ESU <a class="src" href="#f17">F17 p. 3</a></span></div>
+      </div>
+    </article>
+
+    <div class="branch" role="group" aria-label="Otros subcontratistas de Enruta">
+      <p class="branch-head"><b>Por fuera de la alianza con la ESU</b>, Enruta presentó a la Secretaría otros dos subcontratistas. La Secretaría «toma conocimiento» <a class="src" href="#f24">F24 p. 9</a> y afirma que no autorizó ni aprobó el Anexo 1 «ni acto derivado alguno» <a class="src" href="#f26">F26 p. 2</a>.</p>
+      <div class="branch-grid">
+        <div class="mini">
+          <div><h4>SYNERJOY BPO S.A.S.</h4><span class="id">NIT 800.133.032-9 · Cali</span></div>
+          <ul>
+            <li>Operará la Línea Única de Atención Ciudadana del proyecto, por voz y WhatsApp; ya opera el contact center institucional de Enruta <a class="src" href="#f24">F24 p. 5</a></li>
+            <li>Instrumento: Alianza CDAV-126-2023 y su Anexo No. 1 (31 ago 2023), vigente hasta el 15 nov 2026 por el Otrosí No. 5. El anexo técnico de la línea estaba «en trámite» <a class="src" href="#f24">F24 pp. 6, 9</a></li>
+            <li>El Otrosí No. 6 del 13 de octubre de 2026 prorrogó el anexo hasta el 31 de enero de 2027 y le fijó una participación en porcentajes por sesión atendida y por capacidad simultánea, sin un valor en pesos <a class="src" href="#f39">F39</a></li>
+          </ul>
+        </div>
+        <div class="mini">
+          <div><h4>GEOSOLUCIONES DAJ S.A.S.</h4><span class="id">Empresa caleña de consultoría</span></div>
+          <ul>
+            <li>Diagnóstico, levantamiento y actualización del inventario técnico y georreferenciado de las 523 intersecciones: 467 de levantamiento integral y 56 de revisión <a class="src" href="#f25">F25 pp. 10–11</a></li>
+            <li>Contrato por <b>$1.780.000.000</b>, aprobado por el Comité Asesor de Contratación de Enruta (7 oct, sesión 16) y por su Junta Directiva (9 oct, sesión extraordinaria 415) <a class="src" href="#f25">F25 pp. 10–11</a></li>
+            <li>En el Anexo 1, el diagnóstico y el inventario quedaron a cargo de Enruta, no de la ESU <a class="src" href="#f17">F17 p. 4</a></li>
+            <li>Contrato CDAV-194-2026: se paga el 90 % por intersección recibida a satisfacción. Enruta aprobó sus pólizas el 4 de noviembre <a class="src" href="#f38">F38</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="link"><div class="stem" aria-hidden="true"></div>
+      <div class="slip">
+        <div class="slip-top"><h4>Alianza Marco CDAV-160-2026 (22 sep) y su Anexo 1 (9 oct 2026)</h4><span class="amt">11,91 % / 88,09 %</span></div>
+        <ul>
+          <li>La alianza marco dura cinco años; el Anexo 1 es el primer negocio derivado, para la red de Cali <a class="src" href="#f14">F14 p. 5</a><a class="src" href="#f17">F17 p. 1</a></li>
+          <li>Valor del Anexo 1: «indeterminado pero determinable»; para la póliza se estima en 12.628,32 SMLMV. La Junta de Enruta lo aprobó por $22.110.992.363 <a class="src" href="#f17">F17 pp. 2–3</a></li>
+          <li>Los ingresos se reparten 11,91 % para Enruta y 88,09 % para la ESU, liquidados cada mes sobre lo facturado a la Secretaría <a class="src" href="#f17">F17 p. 3</a></li>
+          <li>Enruta «facturará y/o recaudará» los recursos del Distrito y le transfiere a la ESU su parte en máximo cinco días hábiles <a class="src" href="#f17">F17 p. 3</a></li>
+          <li>La ESU asume 12 grupos de obligaciones: operación, mantenimiento, suministro con la bolsa, laboratorio, almacén, vandalismo, informes <a class="src" href="#f17">F17 p. 4</a></li>
+          <li>Ambos aliados asumen como gasto común «el valor del descuento por estampillas que realice la Secretaría de Movilidad» <a class="src" href="#f17">F17 p. 3</a></li>
+          <li>Garantías a favor del Distrito, de Seguros del Estado: póliza de Enruta 45-44-101178066 por $1.185.038.635,69 y póliza de la ESU 65-44-101252762 por $8.764.907.927,85. Las dos las aprobó Enruta, el 13 y el 15 de octubre <a class="src" href="#f37">F37</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <article class="node c-s">
+      <div class="node-head"><h3>ESU · Empresa para la Seguridad y Soluciones Urbanas</h3><span class="id">NIT 890.984.761-8 · Medellín</span></div>
+      <div class="node-body">
+        <div><span class="lbl">Naturaleza</span><span>Empresa industrial y comercial del Estado, vinculada al Municipio de Medellín <a class="src" href="#f18">F18 p. 2</a></span></div>
+        <div><span class="lbl">Firma</span><span>Mateo González Benítez, gerente. Su Junta aprobó la alianza el 27 de agosto (Acta 315) <a class="src" href="#f16">F16</a><a class="src" href="#f18">F18 p. 21</a></span></div>
+        <div><span class="lbl">Recibe y paga</span><span>Recibe el 88,09 %. Paga la orden a Unión Eléctrica «con cargo a los recursos de su presupuesto» <a class="src" href="#f18">F18 p. 8</a></span></div>
+      </div>
+    </article>
+
+    <div class="link"><div class="stem" aria-hidden="true"></div>
+      <div class="slip">
+        <div class="slip-top"><h4>Orden de Servicio No. 32 al Acuerdo Marco 202400211 · 15 oct 2026</h4><span class="amt">$14.289.775.883</span></div>
+        <ul>
+          <li>4 meses de servicio a $775.917.748 ($3.103.670.992), bolsa de materiales y repuestos de $8.904.544.036 e IVA de $2.281.560.855 <a class="src" href="#f18">F18 p. 7</a></li>
+          <li>Se escogió con la Solicitud de Propuesta Económica No. 54 entre los aliados proveedores de la ESU (proceso SPO 2024-5) <a class="src" href="#f18">F18 p. 5</a></li>
+          <li>Le traslada a Unión Eléctrica los mismos 12 grupos de obligaciones del Anexo 1 <a class="src" href="#f18">F18 pp. 6–7</a></li>
+          <li>Rige hasta el 31 de diciembre de 2026, aunque el acuerdo marco que la soporta vence el 2 de diciembre <a class="src" href="#f18">F18 pp. 1, 10</a></li>
+          <li>Publicada en el portal de contratación de la ESU; no aparece en SECOP II <a class="src" href="#f18">F18</a><a class="src" href="#f21">F21</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <article class="node c-u">
+      <div class="node-head"><h3>Unión Eléctrica S.A.</h3><span class="id">NIT 890.937.250-6 · Medellín</span></div>
+      <div class="node-body">
+        <div><span class="lbl">Vínculo</span><span>Aliado proveedor de la ESU desde el Acuerdo Marco 202400211 del 29 de noviembre de 2024, de cuantía indeterminada <a class="src" href="#f18">F18 pp. 1–2</a><a class="src" href="#f19">F19</a></span></div>
+        <div><span class="lbl">Firma</span><span>Julio César Correa Mazo, representante legal <a class="src" href="#f18">F18 p. 21</a></span></div>
+        <div><span class="lbl">Se obliga a</span><span>Prestar la administración, operación y mantenimiento de la red semafórica de Cali <a class="src" href="#f18">F18 p. 1</a></span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============================ LA PLATA ============================ -->
+<section id="plata">
+  <div class="sec-head">
+    <div class="kicker">2 · A dónde iría el dinero</div>
+    <h2>De cada $100 que paga el Distrito</h2>
+    <p class="muted">Topes calculados con las cifras de los documentos. Suponen que todo se ejecuta y se factura completo; las salvedades están debajo de la tabla.</p>
+  </div>
+
+  <div class="bar" role="img" aria-label="Reparto del valor del contrato: Enruta hasta 18,0 %, ESU hasta 21,8 %, Unión Eléctrica 60,2 %">
+    <div class="c-e" style="width:17.97%">18,0 %</div>
+    <div class="c-s" style="width:21.85%">21,8 %</div>
+    <div class="c-u" style="width:60.18%">60,2 %</div>
+  </div>
+  <div class="legend">
+    <div><span class="tag c-e"><span class="dot"></span>Enruta · hasta</span><b>$4.266.099.190</b><span class="muted">Cuota de gerencia más el 11,91 % de los $22.110.992.363</span></div>
+    <div><span class="tag c-s"><span class="dot"></span>ESU · hasta</span><b>$5.187.797.290</b><span class="muted">Su 88,09 % menos lo que le encarga a Unión Eléctrica</span></div>
+    <div><span class="tag c-u"><span class="dot"></span>Unión Eléctrica</span><b>$14.289.775.883</b><span class="muted">Valor de la Orden de Servicio No. 32</span></div>
+  </div>
+
+  <div class="money-grid">
+    <div class="panel">
+      <h3>El cálculo, paso a paso</h3>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Paso</th><th class="r">Monto</th><th class="r">% del contrato</th></tr></thead>
+          <tbody>
+            <tr class="tot"><td>El Distrito paga a Enruta <a class="src" href="#f1">F1 p. 8</a></td><td class="r">$23.743.672.363</td><td class="r">100,0 %</td></tr>
+            <tr><td>Enruta: cuota de gerencia <a class="src" href="#f1">F1 p. 8</a></td><td class="r">$1.632.680.000</td><td class="r">6,9 %</td></tr>
+            <tr><td>Enruta: 11,91 % de $22.110.992.363 <a class="src" href="#f17">F17 p. 3</a></td><td class="r">$2.633.419.190</td><td class="r">11,1 %</td></tr>
+            <tr><td>ESU: 88,09 % de $22.110.992.363 <a class="src" href="#f17">F17 p. 3</a></td><td class="r">$19.477.573.173</td><td class="r">82,0 %</td></tr>
+            <tr class="sub"><td>&nbsp;&nbsp;de eso, encargado a Unión Eléctrica <a class="src" href="#f18">F18 p. 7</a></td><td class="r">$14.289.775.883</td><td class="r">60,2 %</td></tr>
+            <tr class="sub"><td>&nbsp;&nbsp;de eso, diferencia que queda en la ESU</td><td class="r">$5.187.797.290</td><td class="r">21,8 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="caveats">
+        <li>La bolsa de repuestos se ejecuta por demanda y no obliga a gastarla toda <a class="src" href="#f2">F2 p. 39</a><a class="src" href="#f18">F18 p. 8</a>; lo que no se invierta debe devolverse al Distrito <a class="src" href="#f1">F1 p. 10</a>. Si se ejecuta menos, todas las cifras bajan.</li>
+        <li>El Anexo 1 reparte «los ingresos» facturados a la Secretaría y no dice si la base es el contrato completo o solo los recursos administrados. Se usaron los $22.110.992.363 con los que la Junta de Enruta aprobó el anexo <a class="src" href="#f17">F17 p. 2</a>.</li>
+        <li>Supone que la ESU no contrata nada más para Cali con esos recursos.</li>
+        <li>Tampoco descuenta el contrato de inventario de Enruta con GEOSOLUCIONES DAJ S.A.S. por $1.780.000.000 <a class="src" href="#f25">F25 p. 11</a>. Según la Secretaría, los $22.110.992.363 incluyen el diagnóstico y el inventario <a class="src" href="#f26">F26 p. 5</a>, que en el Anexo 1 quedaron a cargo de Enruta <a class="src" href="#f17">F17 p. 4</a>.</li>
+        <li>Al girar, Tesorería descontó $2.601.293.220 de estampillas: a la cuenta de los recursos administrados entraron $19.509.699.141 <a class="src" href="#f28">F28</a><a class="src" href="#f27">F27 p. 7</a>. El 9 de diciembre el supervisor le escribió a Tesorería que ese descuento se hizo «apartándose de lo estipulado» en el contrato y en la Resolución 4487 <a class="src" href="#f40">F40</a>.</li>
+      </ul>
+    </div>
+
+    <div class="panel">
+      <h3>De qué está hecho cada valor</h3>
+      <div class="comp">
+        <span class="tag c-d"><span class="dot"></span>Contrato 1668-2026 <a class="src" href="#f1">F1 p. 8</a></span>
+        <div class="comp-row"><span>Recursos por administrar (sin IVA)</span><span>$18.580.665.851</span></div>
+        <div class="comp-row"><span>IVA de esos recursos</span><span>$3.530.326.512</span></div>
+        <div class="comp-row"><span>Honorarios de gerencia (sin IVA)</span><span>$1.372.000.000</span></div>
+        <div class="comp-row"><span>IVA de los honorarios</span><span>$260.680.000</span></div>
+      </div>
+      <div class="comp">
+        <span class="tag c-u"><span class="dot"></span>Orden de Servicio No. 32 <a class="src" href="#f18">F18 pp. 7–8</a></span>
+        <div class="comp-row"><span>Servicio mensual × 4 meses</span><span>$3.103.670.992</span></div>
+        <div class="comp-row"><span>Bolsa de materiales y repuestos</span><span>$8.904.544.036</span></div>
+        <div class="comp-row"><span>IVA 19 %</span><span>$2.281.560.855</span></div>
+        <div class="comp-row"><span>CDP de la ESU</span><span>2026001342</span></div>
+      </div>
+      <div class="comp">
+        <span class="tag c-d"><span class="dot"></span>Garantías del contrato a favor del Distrito <a class="src" href="#f9">F9</a></span>
+        <div class="comp-row"><span>Cumplimiento (20 % de la cuota de gerencia)</span><span>$326.536.000</span></div>
+        <div class="comp-row"><span>Proporción frente a los $22.110.992.363 girados</span><span>1,5 %</span></div>
+        <div class="comp-row"><span>Valor asegurado total de la póliza (cuatro amparos) <a class="src" href="#f26">F26 p. 10</a></span><span>$734.706.000</span></div>
+        <div class="comp-row"><span>Proporción del total frente al giro</span><span>3,3 %</span></div>
+      </div>
+      <div class="comp">
+        <span class="tag c-d"><span class="dot"></span>Giro y cuenta exclusiva <a class="src" href="#f28">F28</a><a class="src" href="#f27">F27 pp. 1–2, 7</a><a class="src" href="#f35">F35</a></span>
+        <div class="comp-row"><span>Valor base de los cuatro comprobantes</span><span>$22.110.992.361</span></div>
+        <div class="comp-row"><span>Estampillas descontadas por Tesorería</span><span>$2.601.293.220</span></div>
+        <div class="comp-row"><span>Neto abonado a la cuenta</span><span>$19.509.699.141</span></div>
+        <div class="comp-row"><span>Intereses al 30 de noviembre, que son del Distrito</span><span>$241.540.574</span></div>
+        <div class="comp-row"><span>Saldo de los recursos al 30 de noviembre</span><span>$19.734.308.400</span></div>
+        <div class="comp-row"><span>Pagos con esos recursos al 30 de noviembre</span><span>$0</span></div>
+      </div>
+      <div class="comp">
+        <span class="tag c-e"><span class="dot"></span>Garantías del Anexo 1 a favor del Distrito <a class="src" href="#f37">F37</a></span>
+        <div class="comp-row"><span>Póliza de la ESU (valor asegurado total)</span><span>$8.764.907.927,85</span></div>
+        <div class="comp-row"><span>Póliza de Enruta (valor asegurado total)</span><span>$1.185.038.635,69</span></div>
+        <div class="comp-row"><span>Cumplimiento sumado: 20 % de $22.110.992.363</span><span>$4.422.198.472,69</span></div>
+        <div class="comp-row"><span>Quién las aprobó</span><span>Enruta</span></div>
+      </div>
+      <div class="comp">
+        <span class="tag c-e"><span class="dot"></span>Facturas del 14 de diciembre, corte 30 nov <a class="src" href="#f34">F34</a><a class="src" href="#f32">F32 pp. 2, 22</a></span>
+        <div class="comp-row"><span>FEV10604: honorarios, 3,94 % (a nombre del Distrito)</span><span>$64.370.068</span></div>
+        <div class="comp-row"><span>FEV10605: «ejecución de los recursos administrados», 3,94 % (a nombre de Enruta)</span><span>$871.748.346</span></div>
+        <div class="comp-row"><span>Pagado a Enruta al 16 de diciembre</span><span>$0</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CRONOLOGÍA ============================ -->
+<section id="cronologia">
+  <div class="sec-head">
+    <div class="kicker">3 · Cuándo pasó cada cosa</div>
+    <h2>Cronología de junio a diciembre de 2026</h2>
+    <p class="muted">Las fechas en rojo son las que conviene mirar con lupa. Los botones filtran por entidad.</p>
+  </div>
+  <div class="filters" role="group" aria-label="Filtrar por entidad">
+    <button type="button" id="flt-all" data-f="all" aria-pressed="true">Todas</button>
+    <button type="button" id="flt-d" data-f="d" aria-pressed="false"><span class="dot c-d"></span>Distrito</button>
+    <button type="button" id="flt-e" data-f="e" aria-pressed="false"><span class="dot c-e"></span>Enruta</button>
+    <button type="button" id="flt-s" data-f="s" aria-pressed="false"><span class="dot c-s"></span>ESU</button>
+    <button type="button" id="flt-u" data-f="u" aria-pressed="false"><span class="dot c-u"></span>Unión Eléctrica</button>
+    <button type="button" id="flt-p" data-f="p" aria-pressed="false"><span class="dot c-p"></span>Diputado</button>
+  </div>
+
+  <div class="tl" id="tl">
+    <div class="month">Junio – julio</div>
+    <div class="ev" data-w="d"><span class="d">1 jun</span><span class="who"><span class="dot c-d"></span></span><span class="t">La Secretaría abre la Licitación Pública 851-2026 para comprar e instalar 23 controladores, con presupuesto de $5.063.364.425 (Res. 1901) <a class="src" href="#f11">F11 p. 1</a><a class="src" href="#f13">F13 p. 6</a></span></div>
+    <div class="ev" data-w="d"><span class="d">3 jul</span><span class="who"><span class="dot c-d"></span></span><span class="t">Se reciben seis ofertas <a class="src" href="#f11">F11 p. 2</a></span></div>
+
+    <div class="month">Agosto</div>
+    <div class="ev" data-w="d"><span class="d">4 ago</span><span class="who"><span class="dot c-d"></span></span><span class="t">Se abren por error, antes de tiempo, los sobres económicos de las seis ofertas <a class="src" href="#f11">F11 p. 2</a></span></div>
+    <div class="ev hot" data-w="d"><span class="d">5 ago</span><span class="who"><span class="dot c-d"></span></span><span class="t">Se expide el CDP 3500276810 por $23.763.000.000 para la «Gerencia estratégica de la red semaforizada», cuando la licitación aún no se había revocado <a class="src" href="#f5">F5</a><a class="src" href="#f3">F3 p. 1</a></span></div>
+    <div class="ev" data-w="d"><span class="d">18 ago</span><span class="who"><span class="dot c-d"></span></span><span class="t">Resolución 3285: se revoca la licitación <a class="src" href="#f11">F11 p. 8</a></span></div>
+    <div class="ev" data-w="d"><span class="d">19 ago</span><span class="who"><span class="dot c-d"></span></span><span class="t">Se cancela el concurso de interventoría 1532-2026, de $475.895.337, porque ya no habría contrato que vigilar <a class="src" href="#f12">F12 p. 1</a></span></div>
+    <div class="ev" data-w="e"><span class="d">26 ago</span><span class="who"><span class="dot c-e"></span></span><span class="t">La Dirección Operativa de Enruta pide iniciar la contratación de una alianza marco <a class="src" href="#f15">F15</a></span></div>
+    <div class="ev hot" data-w="e s"><span class="d">27 ago</span><span class="who"><span class="dot c-e"></span><span class="dot c-s"></span></span><span class="t">Enruta pide cotización a la ESU, SITT y Quipux. Ese mismo día, la Junta Directiva de la ESU «aprobó la alianza estratégica con CDAV (ENRUTA)» y autorizó firmar el contrato marco «y del primer contrato derivado» (Acta 315) <a class="src" href="#f15">F15 p. 1</a><a class="src" href="#f16">F16</a></span></div>
+    <div class="ev" data-w="s"><span class="d">31 ago</span><span class="who"><span class="dot c-s"></span></span><span class="t">La ESU envía su propuesta, en un archivo titulado «Propuesta comercial Enruta Cali agosto 2026» <a class="src" href="#f15">F15</a></span></div>
+
+    <div class="month">Septiembre</div>
+    <div class="ev" data-w="e"><span class="d">3 sep</span><span class="who"><span class="dot c-e"></span></span><span class="t">Cierra el plazo de las propuestas <a class="src" href="#f18">F18 p. 3</a></span></div>
+    <div class="ev hot" data-w="e"><span class="d">7 sep</span><span class="who"><span class="dot c-e"></span></span><span class="t">El Comité Asesor de Contratación de Enruta escoge a la ESU (950 puntos; SITT 50; Quipux 0) para «atender las necesidades planteadas por la Secretaría de Movilidad de Santiago de Cali» (Acta 015) <a class="src" href="#f15">F15</a></span></div>
+    <div class="ev" data-w="d"><span class="d">11 sep</span><span class="who"><span class="dot c-d"></span></span><span class="t">La Secretaría envía al DACP los documentos del «contrato interadministrativo de administración delegada» <a class="src" href="#f7">F7</a></span></div>
+    <div class="ev hot" data-w="d"><span class="d">20 sep</span><span class="who"><span class="dot c-d"></span></span><span class="t">El DACP advierte un «riesgo real» de que la prestación dominante sea el suministro de bienes, «actividad que debería surtir un proceso competitivo» <a class="src" href="#f7">F7 p. 13</a></span></div>
+    <div class="ev" data-w="d"><span class="d">21 sep</span><span class="who"><span class="dot c-d"></span></span><span class="t">La Secretaría no acoge esas recomendaciones y designa el equipo que estructura el contrato <a class="src" href="#f7">F7</a><a class="src" href="#f6">F6</a></span></div>
+    <div class="ev" data-w="d e s"><span class="d">22 sep</span><span class="who"><span class="dot c-d"></span><span class="dot c-e"></span><span class="dot c-s"></span></span><span class="t">El DACP da «por surtido» el procedimiento de revisión. Enruta y la ESU firman la Alianza Marco CDAV-160-2026 <a class="src" href="#f7">F7</a><a class="src" href="#f17">F17 p. 1</a></span></div>
+    <div class="ev hot" data-w="d e"><span class="d">23 sep</span><span class="who"><span class="dot c-d"></span><span class="dot c-e"></span></span><span class="t">Resolución 4353 justifica la contratación directa y se firma el contrato 1668-2026. El mismo día, Enruta emite el concepto financiero de la alianza con la ESU <a class="src" href="#f8">F8</a><a class="src" href="#f1">F1</a><a class="src" href="#f17">F17 · solicitud p. 14</a></span></div>
+    <div class="ev hot" data-w="d"><span class="d">24 sep</span><span class="who"><span class="dot c-d"></span></span><span class="t">Fecha del análisis del sector del contrato: un día después de firmado <a class="src" href="#f4">F4 p. 1</a></span></div>
+    <div class="ev" data-w="d"><span class="d">28 sep</span><span class="who"><span class="dot c-d"></span></span><span class="t">Se aprueban las garantías, calculadas sobre la cuota de gerencia, y se registra el compromiso presupuestal (RPC 4500441002) <a class="src" href="#f9">F9</a><a class="src" href="#f10">F10</a></span></div>
+    <div class="ev" data-w="e"><span class="d">28 sep</span><span class="who"><span class="dot c-e"></span></span><span class="t">La Junta Directiva de Enruta aprueba el Anexo 1 por $22.110.992.363 (sesión extraordinaria 414) <a class="src" href="#f17">F17 p. 2</a></span></div>
+    <div class="ev hot" data-w="d e"><span class="d">30 sep</span><span class="who"><span class="dot c-d"></span><span class="dot c-e"></span></span><span class="t">En reunión con la Secretaría (acta 082), Enruta relaciona sus subcontratistas: la ESU, el inventario «por definir» y SYNERJOY BPO S.A.S. para la línea de atención. La Secretaría «toma conocimiento» <a class="src" href="#f24">F24 p. 9</a></span></div>
+
+    <div class="month">Octubre</div>
+    <div class="ev" data-w="d"><span class="d">2 oct</span><span class="who"><span class="dot c-d"></span></span><span class="t">Resolución 4152.010.21.0.4487, para el desembolso de los recursos <a class="src" href="#f20">F20 p. 10</a><a class="src" href="#f28">F28</a></span></div>
+    <div class="ev" data-w="e"><span class="d">7 oct</span><span class="who"><span class="dot c-e"></span></span><span class="t">El Comité Asesor de Contratación de Enruta aprueba contratar a GEOSOLUCIONES DAJ S.A.S. para el inventario (sesión 16) <a class="src" href="#f25">F25 p. 10</a></span></div>
+    <div class="ev hot" data-w="e"><span class="d">9 oct</span><span class="who"><span class="dot c-e"></span></span><span class="t">La Junta Directiva de Enruta aprueba el contrato de inventario de las 523 intersecciones por $1.780.000.000 (sesión extraordinaria 415) <a class="src" href="#f25">F25 p. 11</a></span></div>
+    <div class="ev" data-w="d e s"><span class="d">9 oct</span><span class="who"><span class="dot c-d"></span><span class="dot c-e"></span><span class="dot c-s"></span></span><span class="t">Enruta y la ESU firman el Anexo 1. La Secretaría designa supervisor a Daniel Santiago Recamán Maya, 16 días después de firmado el contrato <a class="src" href="#f17">F17</a><a class="src" href="#f20">F20 p. 2</a></span></div>
+    <div class="ev" data-w="e"><span class="d">13 oct</span><span class="who"><span class="dot c-e"></span></span><span class="t">Seguros del Estado expide la póliza de Enruta para el Anexo 1 ($1.185.038.635,69, con el Distrito como asegurado) y Enruta la aprueba <a class="src" href="#f37">F37</a>. El mismo día, Enruta y SYNERJOY firman el Otrosí No. 6, que extiende la línea de atención hasta el 31 de enero de 2027 <a class="src" href="#f39">F39</a></span></div>
+    <div class="ev" data-w="e s"><span class="d">15 oct</span><span class="who"><span class="dot c-e"></span><span class="dot c-s"></span></span><span class="t">Se expide la póliza de la ESU para el Anexo 1 ($8.764.907.927,85) y Enruta la aprueba ese mismo día <a class="src" href="#f37">F37</a></span></div>
+    <div class="ev hot" data-w="s u"><span class="d">15 oct</span><span class="who"><span class="dot c-s"></span><span class="dot c-u"></span></span><span class="t">La ESU y Unión Eléctrica firman la Orden de Servicio No. 32 por $14.289.775.883 <a class="src" href="#f18">F18 p. 21</a></span></div>
+    <div class="ev" data-w="p"><span class="d">15 oct</span><span class="who"><span class="dot c-p"></span></span><span class="t">El diputado presenta la reclamación previa, que pide no girar los recursos en un solo pago sin pólizas, y un derecho de petición <a class="src" href="#f22">F22</a><a class="src" href="#f23">F23</a></span></div>
+    <div class="ev hot" data-w="d"><span class="d">16 oct</span><span class="who"><span class="dot c-d"></span></span><span class="t">La Secretaría gira los $22.110.992.363, al día siguiente de la reclamación <a class="src" href="#f20">F20 p. 10</a>. Tesorería descuenta $2.601.293.220 de estampillas y a la cuenta entran $19.509.699.141 <a class="src" href="#f28">F28</a><a class="src" href="#f27">F27 p. 7</a></span></div>
+    <div class="ev" data-w="s"><span class="d">19 oct</span><span class="who"><span class="dot c-s"></span></span><span class="t">La Orden de Servicio No. 32 aparece en el portal de contratación de la ESU <a class="src" href="#f18">F18</a></span></div>
+    <div class="ev" data-w="d e"><span class="d">26 oct</span><span class="who"><span class="dot c-d"></span><span class="dot c-e"></span></span><span class="t">En el comité del contrato (acta 094), Enruta expone la idoneidad de GEOSOLUCIONES DAJ S.A.S., «futuro contratista» del inventario <a class="src" href="#f25">F25 pp. 10–12</a></span></div>
+
+    <div class="ev" data-w="e"><span class="d">29 oct</span><span class="who"><span class="dot c-e"></span></span><span class="t">Fecha del documento del contrato CDAV-194-2026 de Enruta con GEOSOLUCIONES DAJ S.A.S., por $1.780.000.000 con IVA <a class="src" href="#f38">F38</a></span></div>
+
+    <div class="month">Noviembre – diciembre</div>
+    <div class="ev" data-w="e"><span class="d">4 nov</span><span class="who"><span class="dot c-e"></span></span><span class="t">Enruta aprueba las pólizas de GEOSOLUCIONES DAJ S.A.S. <a class="src" href="#f38">F38</a></span></div>
+    <div class="ev" data-w="d p"><span class="d">5 nov</span><span class="who"><span class="dot c-d"></span><span class="dot c-p"></span></span><span class="t">La Secretaría responde la reclamación sin adoptar las medidas pedidas. Al 6 de noviembre, el derecho de petición seguía sin respuesta <a class="src" href="#f20">F20</a></span></div>
+    <div class="ev hot" data-w="d e"><span class="d">9 nov</span><span class="who"><span class="dot c-d"></span><span class="dot c-e"></span></span><span class="t">En el comité (acta 102), la gerente de Enruta pide un otrosí porque el comité «no tendrá capacidad decisoria». También presenta una propuesta de $1.217 millones por cuatro controladores para tres intersecciones vandalizadas del corredor del MIO, y dice que el alcalde definió las intersecciones a intervenir, con 10 por implementar a más tardar el 30 de diciembre <a class="src" href="#f36">F36</a></span></div>
+    <div class="ev hot" data-w="e"><span class="d">15 nov</span><span class="who"><span class="dot c-e"></span></span><span class="t">Vence, según el acta del 30 de septiembre, el Anexo No. 1 de la alianza de Enruta con SYNERJOY (Otrosí No. 5) <a class="src" href="#f24">F24 p. 6</a></span></div>
+    <div class="ev" data-w="p"><span class="d">16 nov</span><span class="who"><span class="dot c-p"></span></span><span class="t">El diputado presenta un nuevo derecho de petición sobre la ejecución del contrato y la cadena Enruta – ESU – Unión Eléctrica <a class="src" href="#f26">F26 p. 1</a></span></div>
+    <div class="ev" data-w="d e"><span class="d">19 nov</span><span class="who"><span class="dot c-d"></span><span class="dot c-e"></span></span><span class="t">Enruta le pide a la Secretaría certificar los descuentos del giro, y la Subsecretaría le pide lo mismo a Hacienda <a class="src" href="#f40">F40</a></span></div>
+    <div class="ev hot" data-w="d e"><span class="d">24 nov</span><span class="who"><span class="dot c-d"></span><span class="dot c-e"></span></span><span class="t">En el comité (acta 104) se informa que 12 de las 24 intersecciones de Semáforos Inteligentes están apagadas. Queda como tarea de Enruta «enviar la propuesta del otro sí a la subsecretaría» <a class="src" href="#f36">F36</a></span></div>
+    <div class="ev" data-w="e"><span class="d">25 nov</span><span class="who"><span class="dot c-e"></span></span><span class="t">Enruta informa a la Secretaría que, al 31 de octubre, «no se han efectuado pagos con cargo a los recursos administrados». Registra $2.601.293.222 de estampillas y $83.792.848 de rendimientos <a class="src" href="#f27">F27 pp. 1–2</a></span></div>
+    <div class="ev" data-w="d e"><span class="d">27 nov</span><span class="who"><span class="dot c-d"></span><span class="dot c-e"></span></span><span class="t">Entre el 27 y el 30 de noviembre se aprueban los primeros 12 tickets con cargo a la bolsa, en 10 intersecciones. No hay consumos en el periodo <a class="src" href="#f32">F32 pp. 17–18</a></span></div>
+    <div class="ev hot" data-w="d p"><span class="d">30 nov</span><span class="who"><span class="dot c-d"></span><span class="dot c-p"></span></span><span class="t">La Secretaría responde: la póliza «carece de una cobertura por el valor íntegro del giro»; no autorizó ni aprobó el Anexo 1 «ni acto derivado alguno», y traslada a Enruta la pregunta sobre los pagos a la ESU y a Unión Eléctrica <a class="src" href="#f26">F26 pp. 2, 10</a></span></div>
+    <div class="ev" data-w="p"><span class="d">2 dic</span><span class="who"><span class="dot c-p"></span></span><span class="t">El diputado le pide a la Secretaría, en 11 puntos, los documentos que faltaron en la respuesta del 30 de noviembre <a class="src" href="#f29">F29 p. 1</a></span></div>
+    <div class="ev hot" data-w="s u"><span class="d">2 dic</span><span class="who"><span class="dot c-s"></span><span class="dot c-u"></span></span><span class="t">Vence el Acuerdo Marco 202400211, que soporta la orden a Unión Eléctrica <a class="src" href="#f18">F18 p. 1</a></span></div>
+    <div class="ev hot" data-w="d"><span class="d">9 dic</span><span class="who"><span class="dot c-d"></span></span><span class="t">El supervisor le escribe a Tesorería que el descuento de estampillas se hizo «apartándose de lo estipulado» en el contrato y en la Resolución 4487, y pregunta si procede el reintegro <a class="src" href="#f40">F40</a></span></div>
+    <div class="ev" data-w="e"><span class="d">14 dic</span><span class="who"><span class="dot c-e"></span></span><span class="t">Enruta radica su informe de gestión y dos facturas por el 3,94 % de avance: la FEV10604 por $64.370.068 y la FEV10605 por $871.748.346, esta a nombre de la propia Enruta <a class="src" href="#f33">F33</a><a class="src" href="#f34">F34</a></span></div>
+    <div class="ev hot" data-w="d e"><span class="d">16 dic</span><span class="who"><span class="dot c-d"></span><span class="dot c-e"></span></span><span class="t">El supervisor pide y justifica el Otrosí No. 1, que se firma ese mismo día. También firma el primer informe de supervisión: lo pagado a Enruta es $0 <a class="src" href="#f31">F31</a><a class="src" href="#f30">F30</a><a class="src" href="#f32">F32 p. 2</a>. Enruta envía los extractos de noviembre <a class="src" href="#f35">F35</a></span></div>
+    <div class="ev" data-w="d p"><span class="d">17 dic</span><span class="who"><span class="dot c-d"></span><span class="dot c-p"></span></span><span class="t">La Secretaría responde los 11 puntos. No explica el fundamento de las estampillas, y en lugar del traslado a Enruta de la pregunta sobre los pagos a la ESU y a Unión Eléctrica anexa otro traslado, sobre energía <a class="src" href="#f29">F29 pp. 4–5</a><a class="src" href="#f42">F42</a></span></div>
+    <div class="ev" data-w="d e s u"><span class="d">31 dic</span><span class="who"><span class="dot c-d"></span><span class="dot c-e"></span><span class="dot c-s"></span><span class="dot c-u"></span></span><span class="t">Vencen el contrato, el Anexo 1 y la Orden de Servicio No. 32 <a class="src" href="#f1">F1 p. 11</a><a class="src" href="#f17">F17 p. 3</a><a class="src" href="#f18">F18 p. 10</a></span></div>
+  </div>
+</section>
+
+<!-- ============================ OBLIGACIONES ============================ -->
+<section id="obligaciones">
+  <div class="sec-head">
+    <div class="kicker">4 · Qué se exige en cada eslabón</div>
+    <h2>Obligaciones y controles, lado a lado</h2>
+    <p class="muted">Los tres documentos remiten al mismo Anexo Técnico No. 1. Lo que cambia es cuánto se exige y quién controla. En rojo, lo que le resta control al Distrito.</p>
+  </div>
+  <div class="scroll panel" style="padding:0">
+    <table class="cmp">
+      <thead>
+        <tr>
+          <th scope="col">Tema</th>
+          <th scope="col"><span class="dot c-d"></span>Contrato 1668-2026<br><span class="muted">Distrito → Enruta</span></th>
+          <th scope="col"><span class="dot c-e"></span>Anexo 1<br><span class="muted">Enruta → ESU</span></th>
+          <th scope="col"><span class="dot c-s"></span>Orden de Servicio No. 32<br><span class="muted">ESU → Unión Eléctrica</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Qué se debe hacer</th>
+          <td>Gerencia integral: inventario, atención de fallas, informes, comité operativo semanal y el Anexo Técnico No. 1 <a class="src" href="#f1">F1 p. 12</a></td>
+          <td>12 grupos: operación, mantenimiento preventivo y correctivo, suministro con la bolsa, laboratorio, almacén, vandalismo, informes. Enruta conserva la «gerencia estratégica» <a class="src" href="#f17">F17 p. 4</a></td>
+          <td>Los mismos 12 grupos, con el mismo Anexo Técnico No. 1 <a class="src" href="#f18">F18 pp. 6–7</a></td></tr>
+        <tr><th scope="row">Red mínima funcionando</th>
+          <td class="flag">70 %. Multa: 0,5 % diario de la cuota de gerencia, hasta 5 % <a class="src" href="#f1">F1 p. 17</a>. Desde el Otrosí No. 1, sobre las «intersecciones en operación», sin las de rezago técnico, Semáforos Inteligentes no entregados, obras de terceros ni causas externas <a class="src" href="#f30">F30 cl. 16.1</a></td>
+          <td>85 %: 445 de 523 intersecciones. Multa: 0,5 % del valor mensual del servicio, hasta 3 % <a class="src" href="#f17">F17 p. 13</a></td>
+          <td>85 %: 445 de 523 intersecciones <a class="src" href="#f18">F18 p. 16</a></td></tr>
+        <tr><th scope="row">Tiempos de atención (num. 6.3)</th>
+          <td>Hasta el otrosí, en los primeros seis meses los valores medidos «no constituyen compromiso de nivel de servicio» <a class="src" href="#f2">F2 p. 46</a>. Desde el Otrosí No. 1 son ANS «exigibles desde el inicio de la prestación», con multa si la causa es imputable a Enruta <a class="src" href="#f30">F30</a></td>
+          <td>90 % de los eventos dentro de los tiempos, después de 30 días de estabilización <a class="src" href="#f17">F17 p. 14</a></td>
+          <td>90 % de los eventos dentro de los tiempos <a class="src" href="#f18">F18 p. 16</a></td></tr>
+        <tr><th scope="row">Quién aprueba cada gasto de la bolsa</th>
+          <td class="flag">Hasta el 15 de diciembre, «la supervisión o de quien se designe para tal fin» <a class="src" href="#f2">F2 p. 36</a>; la justificación del otrosí reconoce que el anexo exigía su «autorización previa» <a class="src" href="#f31">F31 consid. 11</a>. Desde el Otrosí No. 1 la da Enruta, «sin que medie aprobación previa de la supervisión ni del comité» <a class="src" href="#f30">F30 cl. 2</a></td>
+          <td class="flag">Enruta, «en su calidad de gerente del proyecto»; a la Secretaría solo se le informa <a class="src" href="#f17">F17 · Anexo Técnico p. 38</a></td>
+          <td>El supervisor de la ESU <a class="src" href="#f18">F18 p. 9</a></td></tr>
+        <tr><th scope="row">Precio de los ítems no previstos</th>
+          <td class="flag">Antes, con aprobación previa. Desde el Otrosí No. 1 lo fija Enruta y lo informa al comité, sin que eso sea una aprobación. Así entraron 8 ítems, entre ellos controladores ACTROS a $230.091.399 y $255.634.616 <a class="src" href="#f30">F30</a><a class="src" href="#f41">F41</a></td>
+          <td>Enruta conserva «la aprobación de los productos» y «la autorización de decisiones críticas» <a class="src" href="#f17">F17 p. 4</a></td>
+          <td>—</td></tr>
+        <tr><th scope="row">Garantías</th>
+          <td class="flag">Calculadas sobre la cuota de gerencia: cumplimiento por $326.536.000, a favor del Distrito <a class="src" href="#f9">F9</a>. Los cuatro amparos suman $734.706.000 y, según la Secretaría, la póliza «carece de una cobertura por el valor íntegro del giro» <a class="src" href="#f26">F26 p. 10</a></td>
+          <td>20 % de la participación de cada aliado sobre $22.110.992.363, a favor del Distrito <a class="src" href="#f17">F17 p. 5</a>. La ESU se comprometió a constituirlas con el Distrito como beneficiario <a class="src" href="#f24">F24 p. 4</a>. Existen dos pólizas: la de la ESU por $8.764.907.927,85 y la de Enruta por $1.185.038.635,69, ambas con el Distrito como asegurado y aprobadas por Enruta el 13 y el 15 de octubre <a class="src" href="#f37">F37</a></td>
+          <td>20 % del valor de la orden (cumplimiento y calidad), a favor de la ESU <a class="src" href="#f18">F18 p. 10</a></td></tr>
+        <tr><th scope="row">Supervisión</th>
+          <td>Daniel Santiago Recamán Maya, desde el 9 de octubre <a class="src" href="#f20">F20 p. 2</a>. Primer informe de supervisión: 16 de diciembre <a class="src" href="#f32">F32</a></td>
+          <td>Un supervisor que designa Enruta; su nombre no figura en los documentos publicados <a class="src" href="#f17">F17 p. 4</a></td>
+          <td>Un profesional que designa la Subgerencia Administrativa y Financiera de la ESU <a class="src" href="#f18">F18 p. 10</a></td></tr>
+        <tr><th scope="row">Interventoría</th>
+          <td class="flag">No. Los estudios previos marcaron solo supervisión (num. 20) <a class="src" href="#f3">F3 p. 59</a></td>
+          <td>No está pactada</td>
+          <td>No está pactada</td></tr>
+        <tr><th scope="row">Ceder o subcontratar</th>
+          <td class="flag">Libre, sin aprobación de la supervisión (cl. 21) <a class="src" href="#f1">F1 p. 19</a>. Enruta subcontrata además a SYNERJOY y GEOSOLUCIONES; desde el Otrosí No. 1, se le informa al comité en la sesión siguiente a la firma <a class="src" href="#f30">F30 cl. 21</a>; la Secretaría «toma conocimiento» <a class="src" href="#f24">F24 p. 9</a><a class="src" href="#f25">F25 p. 10</a></td>
+          <td>Prohibido ceder sin autorización previa y escrita de Enruta (cl. 17) <a class="src" href="#f17">F17 p. 9</a></td>
+          <td>No encontramos una regla sobre cesión</td></tr>
+        <tr><th scope="row">Cómo se paga</th>
+          <td>Recursos: un solo desembolso, girado el 16 oct. Cuota: mensual <a class="src" href="#f1">F1 p. 9</a>; desde el Otrosí No. 1, según el porcentaje de ejecución (primera factura: 3,94 %) <a class="src" href="#f30">F30 cl. 4</a><a class="src" href="#f34">F34</a><a class="src" href="#f20">F20 p. 10</a></td>
+          <td>Cada mes, sobre lo facturado y recaudado de la Secretaría; Enruta transfiere en máximo 5 días hábiles <a class="src" href="#f17">F17 p. 3</a></td>
+          <td>Pagos parciales por lo ejecutado, 30 días después de la factura, con presupuesto de la ESU <a class="src" href="#f18">F18 pp. 8–9</a></td></tr>
+        <tr><th scope="row">Dónde está publicado</th>
+          <td>SECOP II <a class="src" href="#f1">F1</a></td>
+          <td>SECOP II <a class="src" href="#f17">F17</a></td>
+          <td class="flag">Solo en el portal de la ESU <a class="src" href="#f18">F18</a><a class="src" href="#f21">F21</a></td></tr>
+        <tr><th scope="row">Plazo</th>
+          <td>Hasta el 31 dic 2026 <a class="src" href="#f1">F1 p. 11</a></td>
+          <td>Hasta el 31 dic 2026 <a class="src" href="#f17">F17 p. 3</a></td>
+          <td>Hasta el 31 dic 2026; el acuerdo marco vence el 2 dic <a class="src" href="#f18">F18 pp. 1, 10</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============================ PERSONAS ============================ -->
+<section id="personas">
+  <div class="sec-head">
+    <div class="kicker">5 · Quién firmó, aprobó o decidió</div>
+    <h2>Las personas que aparecen en los documentos</h2>
+    <p class="muted">Se mencionan por lo que firmaron o aprobaron según cada documento, sin atribuirles responsabilidad.</p>
+  </div>
+  <div class="people">
+    <div class="org">
+      <div class="org-head"><span class="dot c-d"></span><h3>Distrito · Secretaría de Movilidad y DACP</h3></div>
+      <dl>
+        <div><dt>Sergio Javier Moncayo Velásquez</dt><dd>Secretario de Movilidad, ordenador del gasto. Firmó la revocatoria de la licitación (18 ago), el envío al DACP (11 sep), la designación del equipo estructurador (21 sep), la justificación de la contratación directa y el contrato (23 sep), el acta de garantías (28 sep) y la respuesta a la reclamación (5 nov) <a class="src" href="#f11">F11</a><a class="src" href="#f7">F7</a><a class="src" href="#f6">F6</a><a class="src" href="#f8">F8</a><a class="src" href="#f1">F1</a><a class="src" href="#f9">F9</a><a class="src" href="#f20">F20</a>. Firmó también el Otrosí No. 1 (16 dic) y la respuesta del 17 de diciembre <a class="src" href="#f30">F30</a><a class="src" href="#f29">F29</a></dd></div>
+        <div><dt>Daniel Santiago Recamán Maya</dt><dd>Subsecretario de Movilidad Sostenible y Seguridad Vial. Supervisor del contrato desde el 9 de octubre <a class="src" href="#f20">F20 p. 2</a>. Pidió y justificó el Otrosí No. 1 y firmó el primer informe de supervisión, ambos el 16 de diciembre <a class="src" href="#f31">F31</a><a class="src" href="#f32">F32</a></dd></div>
+        <div><dt>Juan Sebastián Rendón Carabalí</dt><dd>Jefe de la Unidad de Apoyo a la Gestión. Líder de contratación del proceso; firmó el oficio del 21 de septiembre que no acogió las recomendaciones del DACP <a class="src" href="#f6">F6</a><a class="src" href="#f7">F7</a></dd></div>
+        <div><dt>Equipo estructurador (designado el 21 sep)</dt><dd>Daniel Fernando Ovalle Gómez y Mauricio Domínguez Cardona (jurídicos); Eduardo José Londoño Rengifo, Milton Elkin García Valencia y Jimmy Ricardo Opayome Alvarado (técnicos); William Camilo Bermúdez Salazar (financiero) <a class="src" href="#f6">F6</a>. Ovalle Gómez figura, con María Alejandra Castro, en la «elaboración jurídica» del Otrosí No. 1 <a class="src" href="#f30">F30</a></dd></div>
+        <div><dt>Amanda Catalina Rojas Díaz</dt><dd>Directora del Departamento Administrativo de Contratación Pública (DACP). Firmó la advertencia del 20 de septiembre y el cierre de la revisión del 22 de septiembre <a class="src" href="#f7">F7</a></dd></div>
+      </dl>
+    </div>
+    <div class="org">
+      <div class="org-head"><span class="dot c-e"></span><h3>Enruta</h3></div>
+      <dl>
+        <div><dt>Diana Carolina Reina Cardona</dt><dd>Gerente y representante legal. Firmó el contrato con el Distrito, la alianza marco y el Anexo 1 <a class="src" href="#f1">F1 p. 1</a><a class="src" href="#f14">F14 p. 14</a><a class="src" href="#f17">F17 p. 17</a>. También firmó el Otrosí No. 1 (16 dic) <a class="src" href="#f30">F30</a></dd></div>
+        <div><dt>Cristhian Pabel Londoño Rengifo</dt><dd>Director Operativo. Su dirección pidió la alianza (26 ago); recibió la propuesta de la ESU (31 ago); presentó los criterios de evaluación en el comité y aprobó la alianza y el Anexo 1 <a class="src" href="#f15">F15</a><a class="src" href="#f14">F14 p. 14</a><a class="src" href="#f17">F17 p. 17</a>. El 26 de octubre expuso ante el comité del contrato la idoneidad de GEOSOLUCIONES DAJ S.A.S. <a class="src" href="#f25">F25 p. 10</a></dd></div>
+        <div><dt>María Alejandra Giraldo Flórez</dt><dd>Jefe de la Oficina Asesora Jurídica. Votó en el comité del 7 de septiembre y aprobó la alianza y el Anexo 1 <a class="src" href="#f15">F15</a><a class="src" href="#f17">F17 p. 17</a></dd></div>
+        <div><dt>Nelson Alexander Ordóñez Castillo</dt><dd>Director Administrativo y Financiero. Votó en el comité; su dirección emitió el concepto financiero del 23 de septiembre <a class="src" href="#f15">F15</a><a class="src" href="#f17">F17 p. 2</a></dd></div>
+        <div><dt>Nathalia Sepúlveda Vásquez</dt><dd>Líder de Contratación y secretaria técnica del Comité Asesor de Contratación <a class="src" href="#f15">F15</a>. Aprobó la póliza de Enruta del Anexo 1 (13 oct) <a class="src" href="#f37">F37</a></dd></div>
+        <div><dt>Fredy Alexander Ribero Marulanda</dt><dd>Líder de Contratación (E). Aprobó la póliza de la ESU del Anexo 1 (15 oct) y las de GEOSOLUCIONES DAJ S.A.S. (4 nov) <a class="src" href="#f37">F37</a><a class="src" href="#f38">F38</a></dd></div>
+        <div><dt>Comité Asesor de Contratación (7 sep) y Junta Directiva</dt><dd>En el comité votaron además Carolina Serna Caicedo, Emerson Vela Londoño y Diana Carolina Charry Sánchez <a class="src" href="#f15">F15</a>. La Junta aprobó el Anexo 1 el 28 de septiembre (sesión 414) <a class="src" href="#f17">F17 p. 2</a> y el contrato de inventario con GEOSOLUCIONES DAJ S.A.S. por $1.780.000.000 el 9 de octubre (sesión extraordinaria 415) <a class="src" href="#f25">F25 p. 11</a></dd></div>
+      </dl>
+    </div>
+    <div class="org">
+      <div class="org-head"><span class="dot c-s"></span><h3>ESU</h3></div>
+      <dl>
+        <div><dt>Mateo González Benítez</dt><dd>Gerente. Destinatario de la solicitud de cotización del 27 de agosto; firmó la alianza, el Anexo 1 y la Orden de Servicio No. 32 <a class="src" href="#f15">F15 p. 1</a><a class="src" href="#f17">F17 p. 17</a><a class="src" href="#f18">F18 p. 21</a></dd></div>
+        <div><dt>Kamal Abdul Nassar Montoya</dt><dd>Secretario General. Certificó la decisión de la Junta del 27 de agosto (Acta 315) y aprobó la alianza <a class="src" href="#f16">F16</a><a class="src" href="#f14">F14 p. 14</a></dd></div>
+        <div><dt>Vanessa María Ospina Rendón</dt><dd>Asesora de gerencia en la alianza; como Secretaria General aprobó el Anexo 1 y la Orden de Servicio No. 32 <a class="src" href="#f14">F14 p. 14</a><a class="src" href="#f17">F17 p. 17</a><a class="src" href="#f18">F18 p. 21</a></dd></div>
+        <div><dt>Angélica María López Garcés y Nathalia Restrepo Caro</dt><dd>Subgerente de Servicios y Subgerente Administrativa y Financiera. Aprobaron la alianza, el Anexo 1 y la orden; la subgerencia administrativa designa al supervisor de la orden <a class="src" href="#f17">F17 p. 17</a><a class="src" href="#f18">F18 pp. 10, 21</a></dd></div>
+        <div><dt>Junta Directiva</dt><dd>Aprobó la alianza y el «primer contrato derivado» el 27 de agosto; dejó dicho que el segundo requeriría nueva autorización <a class="src" href="#f16">F16</a></dd></div>
+      </dl>
+    </div>
+    <div class="org">
+      <div class="org-head"><span class="dot c-u"></span><h3>Unión Eléctrica S.A.</h3></div>
+      <dl>
+        <div><dt>Julio César Correa Mazo</dt><dd>Representante legal. Firmó el Acuerdo Marco 202400211 y la Orden de Servicio No. 32 <a class="src" href="#f19">F19</a><a class="src" href="#f18">F18 p. 21</a></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PUNTOS ============================ -->
+<section id="puntos">
+  <div class="sec-head">
+    <div class="kicker">6 · Para el control político</div>
+    <h2>Lo que no cuadra</h2>
+    <p class="muted">Hechos que salen de los documentos y la pregunta que cada uno deja abierta.</p>
+  </div>
+  <div class="points">
+    <div class="point"><h3>La plata se reservó antes de caer la licitación</h3><p>El CDP para la «Gerencia estratégica de la red semaforizada» es del 5 de agosto: el día siguiente a la apertura por error de los sobres y 13 días antes de revocar la licitación <a class="src" href="#f5">F5</a><a class="src" href="#f11">F11</a>.</p><p class="q"><b>Pregunta</b>¿Quién decidió cambiar la licitación por un contrato directo de gerencia, y cuándo?</p></div>
+    <div class="point"><h3>El aliado se escogió antes de que existiera el contrato</h3><p>La Junta de la ESU aprobó la alianza el 27 de agosto, y Enruta escogió a la ESU el 7 de septiembre para atender «las necesidades planteadas por la Secretaría de Movilidad». El contrato se firmó el 23 de septiembre <a class="src" href="#f16">F16</a><a class="src" href="#f15">F15</a><a class="src" href="#f1">F1</a>.</p><p class="q"><b>Pregunta</b>¿Qué le comunicó la Secretaría a Enruta antes del 27 de agosto, y por qué canal?</p></div>
+    <div class="point"><h3>El estudio del mercado lleva fecha posterior a la firma</h3><p>El análisis del sector del contrato está fechado el 24 de septiembre; el contrato es del 23 <a class="src" href="#f4">F4 p. 1</a>.</p><p class="q"><b>Pregunta</b>¿Con qué análisis se decidió contratar y por qué valor?</p></div>
+    <div class="point"><h3>El DACP advirtió y no se le hizo caso</h3><p>El DACP dijo que el suministro e instalación de bienes «debería surtir un proceso competitivo»; la Secretaría mantuvo el contrato directo <a class="src" href="#f7">F7</a>.</p><p class="q"><b>Pregunta</b>¿Por qué no se acogió la advertencia del propio Distrito?</p></div>
+    <div class="point"><h3>El trabajo baja completo por la cadena</h3><p>La ESU le traslada a Unión Eléctrica los mismos 12 grupos de obligaciones que recibió de Enruta, con el mismo anexo técnico <a class="src" href="#f17">F17 p. 4</a><a class="src" href="#f18">F18 pp. 6–7</a>. El concepto financiero de Enruta dice que el contrato y la alianza «generan un excedente de caja para toda la duración del proyecto» <a class="src" href="#f17">F17 p. 2</a>.</p><p class="q"><b>Pregunta</b>¿Qué hacen Enruta y la ESU con medios propios a cambio de hasta $9.453.896.480?</p></div>
+    <div class="point"><h3>Abajo se exige más que arriba</h3><p>Enruta le exige a la ESU, y la ESU a Unión Eléctrica, el 85 % de la red y el 90 % de los eventos a tiempo. Hasta el 16 de diciembre, al Distrito Enruta solo le respondía por el 70 % y sin tiempos exigibles <a class="src" href="#f1">F1 p. 17</a><a class="src" href="#f17">F17 pp. 13–14</a><a class="src" href="#f2">F2 p. 46</a>.</p><p>El Otrosí No. 1 volvió exigibles los tiempos desde el inicio, pero ahora el 70 % se mide sobre las «intersecciones en operación», un universo más chico <a class="src" href="#f30">F30</a>.</p><p class="q"><b>Pregunta</b>¿Por qué el Distrito acepta menos de lo que Enruta y la ESU exigen?</p></div>
+    <div class="point"><h3>El Distrito dejó de aprobar los gastos</h3><p>Hasta el 15 de diciembre, el contrato exigía la autorización previa de la supervisión para gastar la bolsa; lo reconoce la justificación del otrosí <a class="src" href="#f31">F31 consid. 11</a>. El Otrosí No. 1 le pasó esa autorización a Enruta, que además fija el precio de los ítems nuevos, como ya ocurría en su anexo con la ESU <a class="src" href="#f30">F30</a><a class="src" href="#f17">F17 · Anexo Técnico p. 38</a>.</p><p>En el comité del 24 de noviembre quedó como tarea de Enruta «enviar la propuesta del otro sí a la subsecretaría» <a class="src" href="#f36">F36</a>.</p><p class="q"><b>Pregunta</b>¿Quién redactó el otrosí que le quitó al Distrito la aprobación previa del gasto?</p></div>
+    <div class="point"><h3>Las garantías del dinero quedaron afuera del contrato</h3><p>Las pólizas del contrato cubren la cuota de gerencia; las que amparan los $22.110.992.363 están en el pacto entre Enruta y la ESU, y las de la orden protegen a la ESU <a class="src" href="#f9">F9</a><a class="src" href="#f17">F17 p. 5</a><a class="src" href="#f18">F18 p. 10</a>.</p><p>El 30 de noviembre la Secretaría admitió que la póliza «carece de una cobertura por el valor íntegro del giro»: los cuatro amparos suman $734.706.000 <a class="src" href="#f26">F26 p. 10</a>.</p><p>Las del Anexo 1 sí existen: la ESU y Enruta tomaron pólizas por $8.764.907.927,85 y $1.185.038.635,69 con el Distrito como asegurado, y las aprobó la propia Enruta. La de la ESU nombra como coasegurado al «Centro de Diagnóstico Automotor del Valle de Aburrá» <a class="src" href="#f37">F37</a>.</p><p class="q"><b>Pregunta</b>¿Por qué las garantías de los recursos del Distrito las aprueba Enruta y no el Distrito?</p></div>
+    <div class="point"><h3>El giro, al día siguiente de la reclamación</h3><p>El diputado pidió el 15 de octubre no girar en un solo pago sin pólizas; la Secretaría giró el 16 <a class="src" href="#f20">F20 p. 10</a>.</p><p>Las pólizas del Anexo 1 se expidieron el 13 y el 15 de octubre <a class="src" href="#f37">F37</a>.</p><p class="q"><b>Pregunta</b>¿Quién verificó por el Distrito esas garantías antes de girar?</p></div>
+    <div class="point"><h3>La orden pasa el plazo del acuerdo marco</h3><p>La orden rige hasta el 31 de diciembre, pero el acuerdo marco que la soporta vence el 2 de diciembre. La Junta de la ESU autorizó «el primer contrato derivado» y exigió nueva autorización para el segundo <a class="src" href="#f18">F18 pp. 1, 10</a><a class="src" href="#f16">F16</a>.</p><p class="q"><b>Pregunta</b>¿Qué acto de la ESU autorizó la Orden de Servicio No. 32?</p></div>
+    <div class="point"><h3>Nadie interviene</h3><p>La Secretaría canceló la interventoría de la licitación y el contrato que la reemplazó no tiene interventoría; tampoco el anexo ni la orden <a class="src" href="#f12">F12</a><a class="src" href="#f3">F3 p. 59</a>.</p><p class="q"><b>Pregunta</b>¿Quién verifica en campo lo que hace Unión Eléctrica con recursos del Distrito?</p></div>
+    <div class="point"><h3>La última orden no está en SECOP II</h3><p>La ESU debe publicar su actividad contractual en SECOP II (Ley 1150, art. 13, adicionado por la Ley 2195, art. 53). Su último contrato registrado ahí como compradora es del 14 de julio de 2026 <a class="src" href="#f21">F21</a>.</p><p class="q"><b>Pregunta</b>¿Por qué la orden de $14.289 millones solo está en el portal de la ESU?</p></div>
+    <div class="point"><h3>Más subcontratistas por fuera de la alianza</h3><p>Además de la ESU, Enruta presentó la línea de atención con SYNERJOY BPO S.A.S. (30 sep) y el inventario con GEOSOLUCIONES DAJ S.A.S., cuyo contrato de $1.780.000.000 aprobó su Junta el 9 de octubre. La Secretaría «toma conocimiento» y dice que no aprobó «acto derivado alguno» <a class="src" href="#f24">F24 p. 9</a><a class="src" href="#f25">F25 pp. 10–11</a><a class="src" href="#f26">F26 p. 2</a>.</p><p class="q"><b>Pregunta</b>¿Con qué recursos se pagan SYNERJOY y GEOSOLUCIONES, y quién verifica su trabajo?</p></div>
+    <div class="point"><h3>La plata está quieta</h3><p>Al 30 de noviembre no se había hecho ningún pago con cargo a los recursos administrados, y la cuenta sumaba $241.540.574 de intereses. Son del Distrito, pero el Otrosí No. 1 dice que se trasladan al finalizar el contrato <a class="src" href="#f35">F35</a><a class="src" href="#f30">F30 cl. 4</a>.</p><p class="q"><b>Pregunta</b>¿Para qué se giró todo en un solo pago el 16 de octubre?</p></div>
+    <div class="point"><h3>Una factura de $871 millones a nombre de Enruta</h3><p>El 14 de diciembre Enruta facturó $871.748.346, IVA incluido, por el 3,94 % de «ejecución de los recursos administrados». La factura está a nombre de la propia Enruta, y el supervisor condicionó su trámite a que el adquirente sea el Distrito. Hasta el 30 de noviembre no se había pagado nada con esos recursos <a class="src" href="#f34">F34</a><a class="src" href="#f32">F32 p. 22</a><a class="src" href="#f35">F35</a>.</p><p class="q"><b>Pregunta</b>¿Qué se ejecutó por $871 millones, y por qué se factura con IVA lo que el contrato dice que no es ingreso de Enruta?</p></div>
+    <div class="point"><h3>El propio supervisor objeta las estampillas</h3><p>El 9 de diciembre el supervisor escribió que el descuento de $2.601.293.220 se hizo «apartándose de lo estipulado» en el contrato y en la Resolución 4487, y preguntó si procede el reintegro. La Secretaría no respondió el fundamento al diputado <a class="src" href="#f40">F40</a><a class="src" href="#f29">F29 p. 5</a>. Una semana antes del giro, el Anexo 1 Enruta – ESU ya preveía que los aliados asumirían ese descuento <a class="src" href="#f17">F17 p. 3</a>.</p><p class="q"><b>Pregunta</b>¿Volverán los $2.601 millones a la cuenta de los recursos?</p></div>
+    <div class="point"><h3>Mantenimiento preventivo: cero</h3><p>Al 30 de noviembre no había un programa de mantenimiento preventivo aprobado ni intervenciones preventivas. De la bolsa se aprobaron 12 tickets entre el 27 y el 30 de noviembre, sin consumos <a class="src" href="#f32">F32 pp. 17–18</a>.</p><p class="q"><b>Pregunta</b>¿Cuándo empieza el mantenimiento preventivo si el contrato vence el 31 de diciembre?</p></div>
+    <div class="point"><h3>La mitad de los Semáforos Inteligentes, apagados</h3><p>Entre el 7 y el 20 de noviembre estaban apagadas 12 de las 24 intersecciones de Semáforos Inteligentes. El Otrosí No. 1 las sacó de las obligaciones de Enruta hasta que el Distrito las entregue formalmente <a class="src" href="#f36">F36</a><a class="src" href="#f30">F30</a>.</p><p class="q"><b>Pregunta</b>¿Quién responde hoy por esas 24 intersecciones?</p></div>
+    <div class="point"><h3>La pregunta sobre los pagos, sin traslado</h3><p>El diputado pidió el oficio con el que la Secretaría trasladó a Enruta la pregunta sobre los pagos a la ESU y a Unión Eléctrica. La Secretaría anexó otro traslado, sobre el consumo de energía, dirigido a la Unidad de Bienes y Servicios <a class="src" href="#f29">F29 p. 5</a><a class="src" href="#f42">F42</a>.</p><p class="q"><b>Pregunta</b>¿Se le trasladó a Enruta esa pregunta, y cuándo?</p></div>
+  </div>
+</section>
+
+<!-- ============================ FUENTES ============================ -->
+<section id="fuentes">
+  <div class="sec-head">
+    <div class="kicker">7 · De dónde sale cada dato</div>
+    <h2>Fuentes</h2>
+    <p class="muted">Documentos del SECOP II, del portal de contratación de la ESU, las respuestas oficiales de la Secretaría al diputado con sus anexos y las solicitudes que él radicó. Las páginas citadas son las del PDF. Los enlaces marcados con ↗ abren el documento en la <a href="https://drive.google.com/drive/folders/1VcQSUKMGPr6G1CSP-S-9O9vTUn4ZttXP" target="_blank" rel="noopener">carpeta de pruebas de la acción popular</a>, con el número que le asigna el <a href="https://drive.google.com/file/d/1sIOEjneHfYoQfyHnu7JiV01iFDXbPqcR/view" target="_blank" rel="noopener">índice de pruebas</a>. Las fuentes sin ↗ no están en esa carpeta y se consultan en el portal indicado.</p>
+  </div>
+  <ol class="sources">
+    <li id="f1"><span class="k">F1</span><span>Contrato interadministrativo de gerencia integral 4152.010.26.1.1668-2026. <a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10948310&amp;isFromPublicArea=True&amp;isModal=true&amp;asPopupView=true" target="_blank" rel="noopener">SECOP II, proceso CO1.NTC.10948310</a></span></li>
+    <li id="f2"><span class="k">F2</span><span>Anexo Técnico No. 1 del contrato 1668-2026, «Alcance de los servicios». SECOP II, mismo proceso.</span></li>
+    <li id="f3"><span class="k">F3</span><span>Estudios previos del contrato 1668-2026. SECOP II, mismo proceso.</span></li>
+    <li id="f4"><span class="k">F4</span><span>Análisis del sector del contrato 1668-2026, fechado el 24 de septiembre de 2026. SECOP II, mismo proceso.</span></li>
+    <li id="f5"><span class="k">F5</span><span>Certificado de Disponibilidad Presupuestal 3500276810, «Gerencia estratégica de la red semaforizada». SECOP II, mismo proceso.</span></li>
+    <li id="f6"><span class="k">F6</span><span>Designación del equipo estructurador, 21 de septiembre de 2026. SECOP II, mismo proceso.</span></li>
+    <li id="f7"><span class="k">F7</span><span>Revisión del DACP: envío de la Secretaría (11 sep), oficio del DACP 202641350200008244 (20 sep), respuesta de la Secretaría 202641520100060534 (21 sep) y cierre del DACP 202641350200008344 (22 sep). SECOP II, mismo proceso.</span></li>
+    <li id="f8"><span class="k">F8</span><span>Resolución 4152.010.21.0.4353 del 23 de septiembre de 2026, que justifica la contratación directa. SECOP II, mismo proceso.</span></li>
+    <li id="f9"><span class="k">F9</span><span>Acta de aprobación de garantías del contrato 1668-2026, 28 de septiembre de 2026. SECOP II, mismo proceso.</span></li>
+    <li id="f10"><span class="k">F10</span><span>Registro presupuestal de compromiso 4500441002, 28 de septiembre de 2026. SECOP II, mismo proceso.</span></li>
+    <li id="f11"><span class="k">F11</span><span>Resolución 4152.010.21.3285 del 18 de agosto de 2026, que revoca la Licitación Pública 4152.010.32.1.851-2026. SECOP II, proceso CO1.NTC.10344416.</span></li>
+    <li id="f12"><span class="k">F12</span><span>Concurso de méritos 4152.010.32.1.1532-2026 (interventoría), cancelado el 19 de agosto de 2026. SECOP II, proceso CO1.NTC.10626257.</span></li>
+    <li id="f13"><span class="k">F13</span><span>Estudio previo de la Licitación Pública 4152.010.32.1.851-2026. SECOP II.</span></li>
+    <li id="f14"><span class="k">F14</span><span>Alianza Estratégica Marco de Colaboración Empresarial CDAV-160-2026 entre Enruta y la ESU. <a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10933585&amp;isFromPublicArea=True&amp;isModal=true&amp;asPopupView=true" target="_blank" rel="noopener">SECOP II, proceso CO1.NTC.10933585</a></span></li>
+    <li id="f15"><span class="k">F15</span><span>Selección del aliado: solicitud de contratación (26 ago), solicitud de cotización a la ESU (27 ago), correos de respuesta (31 ago y 3 sep), informe de evaluación y Acta 015 del Comité Asesor de Contratación de Enruta (7 sep, p. 27). SECOP II, proceso CO1.NTC.10933585.</span></li>
+    <li id="f16"><span class="k">F16</span><span>Certificación del Secretario General de la ESU sobre la sesión de Junta Directiva del 27 de agosto de 2026 (Acta 315). SECOP II, proceso CO1.NTC.10933585.</span></li>
+    <li id="f17"><span class="k">F17</span><span>Anexo 1 a la Alianza CDAV-160-2026, firmado el 9 de octubre de 2026; su Anexo Técnico 1 (alcance de los servicios de la ESU) y la solicitud de contratación del anexo (25 sep). SECOP II, proceso CO1.NTC.10933585, contrato CO1.PCCNTR.10056851.</span></li>
+    <li id="f18"><span class="k">F18</span><span>Orden de Servicio No. 32 al Acuerdo Marco 202400211, ESU – Unión Eléctrica S.A., 15 de octubre de 2026. <a href="https://www.esucontratacion.com/procesos/view/2941" target="_blank" rel="noopener">Portal de contratación de la ESU, proceso SPO 2024-5</a> (cargada el 19 oct 2026).</span></li>
+    <li id="f19"><span class="k">F19</span><span>Acuerdo Marco 202400211 entre la ESU y Unión Eléctrica S.A., 29 de noviembre de 2024. Portal de contratación de la ESU, proceso SPO 2024-5.</span></li>
+    <li id="f20"><span class="k">F20</span><span>Respuesta de la Secretaría de Movilidad a la reclamación previa del diputado, radicado 202641520100280631 del 5 de noviembre de 2026.</span></li>
+    <li id="f21"><span class="k">F21</span><span>Datos abiertos del SECOP II, contratos electrónicos, consulta del 16 de noviembre de 2026: ESU (NIT 890.984.761-8) como compradora y Unión Eléctrica S.A. (NIT 890.937.250-6) como proveedora. <a href="https://www.datos.gov.co/resource/jbjy-vk9h.json?$limit=1" target="_blank" rel="noopener">datos.gov.co</a></span></li>
+    <li id="f22"><span class="k">F22</span><span>Reclamación previa del diputado Esteban Oliveros Montoya al Alcalde y al Secretario de Movilidad para la protección de derechos colectivos (Ley 1437 de 2011, art. 144, inc. 3), 15 de octubre de 2026.</span></li>
+    <li id="f23"><span class="k">F23</span><span>Derecho de petición de información y documentos del diputado a la Secretaría de Movilidad sobre la red semafórica y el contrato 1668-2026, 15 de octubre de 2026, y correo de radicación a movilidad@cali.gov.co del mismo día.</span></li>
+    <li id="f24"><span class="k">F24</span><span>Acta de reunión No. 4152.010.14.12.082 del 30 de septiembre de 2026, entre la Secretaría de Movilidad y Enruta. Anexa a la respuesta del 30 de noviembre de 2026 (F26).</span></li>
+    <li id="f25"><span class="k">F25</span><span>Acta No. 4152.010.14.12.094 del 26 de octubre de 2026, del comité del contrato 1668-2026. Anexa a F26.</span></li>
+    <li id="f26"><span class="k">F26</span><span>Respuesta de la Secretaría de Movilidad al derecho de petición del diputado del 16 de noviembre de 2026, radicado 202641520100299041 del 30 de noviembre de 2026.</span></li>
+    <li id="f27"><span class="k">F27</span><span>Oficio de Enruta 2026-510-5667-1 del 25 de noviembre de 2026 a la Subsecretaría de Movilidad Sostenible y Seguridad Vial, con los extractos de septiembre y octubre de la cuenta de los recursos administrados y el balance al 31 de octubre. Anexo a F26.</span></li>
+    <li id="f28"><span class="k">F28</span><span>Resolución 4152.010.21.0.4487 del 2 de octubre de 2026, que ordena el desembolso, y comprobantes de egreso 2501954911, 2501954912, 2501954915 y 2501954916 del 16 de octubre de 2026. Anexos a F26.</span></li>
+    <li id="f29"><span class="k">F29</span><span>Respuesta de la Secretaría de Movilidad a la réplica del diputado del 2 de diciembre de 2026, radicado 202641520200042661 del 17 de diciembre de 2026.</span></li>
+    <li id="f30"><span class="k">F30</span><span>Otrosí No. 1 (Modificación No. 1) al contrato 1668-2026, 16 de diciembre de 2026, con el Anexo Técnico No. 1 versión 1.1. Anexos a F29; según la Secretaría, publicados en SECOP II.</span></li>
+    <li id="f31"><span class="k">F31</span><span>Solicitud de modificación del supervisor, radicado 202641520100097934, y justificación de la modificación, ambas del 16 de diciembre de 2026. Anexas a F29.</span></li>
+    <li id="f32"><span class="k">F32</span><span>Informe de supervisión del contrato 1668-2026 (informe parcial, cuota 1), suscrito el 16 de diciembre de 2026. Anexo a F29.</span></li>
+    <li id="f33"><span class="k">F33</span><span>Informe de gestión de Enruta del 28 de septiembre al 30 de noviembre de 2026, radicado 2026-630-6135-1 del 14 de diciembre de 2026. Anexo a F29.</span></li>
+    <li id="f34"><span class="k">F34</span><span>Facturas electrónicas de Enruta FEV10604 y FEV10605 del 14 de diciembre de 2026. Anexas a F29.</span></li>
+    <li id="f35"><span class="k">F35</span><span>Oficio de Enruta 2026-510-6236-1 del 16 de diciembre de 2026, con el extracto de noviembre de la cuenta de los recursos administrados, el auxiliar, la conciliación y el balance al 30 de noviembre. Anexo a F29.</span></li>
+    <li id="f36"><span class="k">F36</span><span>Actas del comité del contrato 4152.020.14.12.102 (9 nov), 103 (18 nov) y 104 (24 nov) de 2026. Anexas a F29.</span></li>
+    <li id="f37"><span class="k">F37</span><span>Pólizas de Seguros del Estado 45-44-101178066 (tomador Enruta, 13 oct) y 65-44-101252762 (tomador ESU, 15 oct) del Anexo 1 a la Alianza CDAV-160-2026, y constancias de aprobación de Enruta del 13 y el 15 de octubre de 2026. Anexas a F29.</span></li>
+    <li id="f38"><span class="k">F38</span><span>Contrato CDAV-194-2026 entre Enruta y GEOSOLUCIONES DAJ S.A.S. y correo de aprobación de sus pólizas del 4 de noviembre de 2026. Anexos a F29.</span></li>
+    <li id="f39"><span class="k">F39</span><span>Otrosí No. 6 al Anexo No. 1 de la Alianza CDAV-126-2023 entre Enruta y SYNERJOY BPO S.A.S., 13 de octubre de 2026. Anexo a F29.</span></li>
+    <li id="f40"><span class="k">F40</span><span>Oficios sobre los descuentos del giro: Enruta 2026-510-5567-1 (19 nov), Subsecretaría a Hacienda 202641520200008704 (19 nov) y Subsecretaría a Tesorería 202641520200009294 (9 dic). Anexos a F29.</span></li>
+    <li id="f41"><span class="k">F41</span><span>Fichas de los ítems no previstos 1.72 a 1.76, 4.28, 7.21 y 7.22 del Otrosí No. 1. Anexas a F29.</span></li>
+    <li id="f42"><span class="k">F42</span><span>Traslado a la UAE de Gestión de Bienes y Servicios, radicado 202641520100095484 (3 dic), y su respuesta, radicado 202641810100065284 (7 dic). Anexos a F29.</span></li>
+  </ol>
+</section>
+
+<footer>
+  Elaborado con documentos públicos para el control político del diputado Esteban Oliveros Montoya. Los porcentajes y los topes de la sección 2 son cálculos propios sobre las cifras citadas. Ninguna mención de una persona implica que haya cometido una falta.
+</footer>
+
+</div>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.filters button');
+  var events = document.querySelectorAll('#tl .ev');
+  var months = document.querySelectorAll('#tl .month');
+  function apply(f) {
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.f === f)); });
+    events.forEach(function (ev) {
+      var who = (ev.dataset.w || '').split(' ');
+      ev.hidden = !(f === 'all' || who.indexOf(f) !== -1);
+    });
+    months.forEach(function (m) {
+      var n = m.nextElementSibling, any = false;
+      while (n && !n.classList.contains('month')) { if (!n.hidden) any = true; n = n.nextElementSibling; }
+      m.hidden = !any;
+    });
+    try { sessionStorage.setItem('tl-filter', f); } catch (e) {}
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { apply(b.dataset.f); }); });
+  var saved = null;
+  try { saved = sessionStorage.getItem('tl-filter'); } catch (e) {}
+  if (saved) apply(saved);
+})();
+</script>
+
+<script>
+{
+  const D = id => 'https://drive.google.com/file/d/' + id + '/view';
+  const P = {
+    p01: ['19IyPa9tYtPIR0GJcCq1CSGRQHVosXHmM', 'Prueba 1 – Anexo Técnico No. 1 del contrato 1668-2026'],
+    p02: ['1mFzW5GExBYw4s82bJrWSY2s8FiVO7V_7', 'Prueba 2 – Estudio previo de la LP 851-2026'],
+    p03: ['1SSCgBjOqJTVokNvL3YIIyuxO8198Zkib', 'Prueba 3 – Anexo Técnico 1 del Anexo 1 (ESU)'],
+    p05: ['19nTw51Ntzgv9VDnSeAWjj11wMJOLbhGo', 'Prueba 5 – Análisis del sector del contrato 1668-2026'],
+    p06: ['1YFWRWC-532jnx-qoJMdEUFikmJnkvfyV', 'Prueba 6 – Respuesta de Movilidad a la reclamación previa'],
+    p07: ['18BrNpZeVR-lGcAd19hZG5NsXMqn1oD84', 'Prueba 7 – Resolución 3285 de 2026, revocatoria de la LP 851-2026'],
+    p08: ['1jjTWbusTfepty57zkmh195Ii0rtGQtOa', 'Prueba 8 – Concurso de interventoría 1532-2026 cancelado'],
+    p09: ['1Jcy9v6xdlrWsd7GbgYkQvUTpu45USC4W', 'Prueba 9 – Contrato 1668-2026'],
+    p10: ['1PGOs0Fsb8n04sSl_T1eVUSyX5lplOvw-', 'Prueba 10 – Constancias del SECOP II del contrato 1668-2026'],
+    p12: ['1u0YO4eZmEm0xaLctZs_7_HawvLtLuczF', 'Prueba 12 – Oficio del DACP del 20 de septiembre de 2026'],
+    p13: ['1E1UKjtdWMf2uDtuDHhj44IWHxSemb3WL', 'Prueba 13 – Oficio de Movilidad del 21 de septiembre de 2026'],
+    p14: ['1_AuJzqn8Y2hRgzDos4rHbLQPLLKCZFs7', 'Prueba 14 – Oficio del DACP del 22 de septiembre de 2026'],
+    p15: ['1jDv_dYbKWr_l9kUoaHdy5N033F2QWaLg', 'Prueba 15 – Anexo 1 a la Alianza CDAV-160-2026'],
+    p16: ['1piosh9IYGuG09xBVNgJEjdmfIyObIY-8', 'Prueba 16 – Orden de Servicio No. 32, ESU a Unión Eléctrica'],
+    p17: ['11ua6pG7ncH5MzZrK-whK_XGneth7V3Mf', 'Prueba 17 – Estudios previos del contrato 1668-2026'],
+    p20: ['1hU0mugbWc8DvvgbvLQkFm_ERcKSPljxS', 'Prueba 20 – Acta de aprobación de garantías del contrato 1668-2026'],
+    p21: ['1tTSqkhouZHaIln8OyZw9CaUWJx2DTuTL', 'Prueba 21 – Reclamación previa del 15 de octubre de 2026'],
+    p22: ['1vPx66qYgSMkroF-K4wsdyPh8dCz9t2mC', 'Prueba 22 – Correo de radicación del derecho de petición'],
+    p23: ['1hR1yDu_Do8yOICzxabe03DsbPvO9_ajn', 'Prueba 23 – Derecho de petición del 15 de octubre de 2026']
+  };
+  const MAP = { f1: 'p09', f2: 'p01', f3: 'p17', f4: 'p05', f9: 'p20', f11: 'p07', f12: 'p08', f13: 'p02', f17: 'p15', f18: 'p16', f20: 'p06', f22: 'p21', f23: 'p23' };
+  const LIST = { f1: ['p09', 'p10'], f2: ['p01'], f3: ['p17'], f4: ['p05'], f7: ['p12', 'p13', 'p14'], f9: ['p20'], f11: ['p07'], f12: ['p08'], f13: ['p02'], f17: ['p15', 'p03'], f18: ['p16'], f20: ['p06'], f22: ['p21'], f23: ['p23', 'p22'] };
+  const dacp = a => {
+    const t = (a.parentElement && a.parentElement.textContent) || '';
+    if (/no acog/.test(t)) return 'p13';
+    if (/por surtido/.test(t)) return 'p14';
+    if (/riesgo real|DACP la cifra|proceso competitivo/.test(t)) return 'p12';
+    return null;
+  };
+  const open = (a, p, pg) => {
+    a.href = D(P[p][0]);
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.dataset.drive = p;
+    a.title = 'Abrir ' + P[p][1] + (pg ? ', ' + pg : '') + ', en Google Drive';
+  };
+  document.querySelectorAll('a.src[href^="#f"]').forEach(a => {
+    const k = a.getAttribute('href').slice(1);
+    const txt = a.textContent;
+    let p = null;
+    if (txt.indexOf('Anexo Técnico') !== -1) p = 'p03';
+    else if (txt.indexOf('solicitud') !== -1) p = null;
+    else if (k === 'f7') p = dacp(a);
+    else p = MAP[k] || null;
+    if (!p) return;
+    const m = txt.match(/pp?\. [\d–, ]+/);
+    open(a, p, m ? m[0].trim() : '');
+  });
+  Object.keys(LIST).forEach(k => {
+    const li = document.getElementById(k);
+    if (!li || !li.lastElementChild) return;
+    const box = document.createElement('span');
+    box.className = 'open';
+    LIST[k].forEach(p => {
+      const a = document.createElement('a');
+      open(a, p, '');
+      a.textContent = P[p][1].split(' – ')[0] + ' ↗';
+      box.appendChild(a);
+    });
+    li.lastElementChild.appendChild(box);
+  });
+}
+</script>
+
+</body></html>
