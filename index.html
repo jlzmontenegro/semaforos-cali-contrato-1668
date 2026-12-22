@@ -652,7 +652,7 @@ html { scroll-behavior: smooth; }
   <div class="sec-head">
     <div class="kicker">7 · De dónde sale cada dato</div>
     <h2>Fuentes</h2>
-    <p class="muted">Documentos del SECOP II, del portal de contratación de la ESU, las respuestas oficiales de la Secretaría al diputado con sus anexos y las solicitudes que él radicó. Las páginas citadas son las del PDF. Los enlaces marcados con ↗ abren el documento en la <a href="https://drive.google.com/drive/folders/1VcQSUKMGPr6G1CSP-S-9O9vTUn4ZttXP" target="_blank" rel="noopener">carpeta de pruebas de la acción popular</a>, con el número que le asigna el <a href="https://drive.google.com/file/d/1sIOEjneHfYoQfyHnu7JiV01iFDXbPqcR/view" target="_blank" rel="noopener">índice de pruebas</a>. Las fuentes sin ↗ no están en esa carpeta y se consultan en el portal indicado.</p>
+    <p class="muted">Documentos del SECOP II, del portal de contratación de la ESU, las respuestas oficiales de la Secretaría al diputado con sus anexos y las solicitudes que él radicó. Las páginas citadas son las del PDF. Los enlaces marcados con ↗ abren el documento en la <a href="https://drive.google.com/drive/folders/1VcQSUKMGPr6G1CSP-S-9O9vTUn4ZttXP" target="_blank" rel="noopener">carpeta de pruebas de la acción popular</a>, con el número que le asigna el <a href="https://drive.google.com/file/d/1sIOEjneHfYoQfyHnu7JiV01iFDXbPqcR/view" target="_blank" rel="noopener">índice de pruebas</a>. Las demás fuentes con ↗ abren una copia en PDF publicada en este sitio, en una pestaña nueva. En esas copias se taparon números de cuentas bancarias, números de cédula, teléfonos celulares y correos personales; el resto del documento está igual al que entregó la entidad. Las fuentes sin ↗ se consultan en el portal indicado.</p>
   </div>
   <ol class="sources">
     <li id="f1"><span class="k">F1</span><span>Contrato interadministrativo de gerencia integral 4152.010.26.1.1668-2026. <a href="https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10948310&amp;isFromPublicArea=True&amp;isModal=true&amp;asPopupView=true" target="_blank" rel="noopener">SECOP II, proceso CO1.NTC.10948310</a></span></li>
@@ -771,6 +771,19 @@ html { scroll-behavior: smooth; }
     a.dataset.drive = p;
     a.title = 'Abrir ' + P[p][1] + (pg ? ', ' + pg : '') + ', en Google Drive';
   };
+  const DOCS = {"f5": "docs/F05_CDP_3500276810.pdf", "f6": "docs/F06_Designacion_equipo_estructurador_2026-09-21.pdf", "f8": "docs/F08_Resolucion_4353_de_2026.pdf", "f10": "docs/F10_RPC_4500441002.pdf", "f14": "docs/F14_Alianza_Marco_CDAV-160-2026.pdf", "f15": "docs/F15_Seleccion_del_aliado_ESU.pdf", "f16": "docs/F16_Certificacion_Junta_ESU_Acta_315.pdf", "f24": "docs/F24_Acta_082_2026-09-30.pdf", "f25": "docs/F25_Acta_094_2026-10-26.pdf", "f26": "docs/F26_Respuesta_Movilidad_2026-11-30.pdf", "f27": "docs/F27_Oficio_Enruta_extractos_sep-oct_2026-11-25.pdf", "f28": "docs/F28_Resolucion_4487_y_comprobantes_de_egreso.pdf", "f29": "docs/F29_Respuesta_Movilidad_2026-12-17.pdf", "f30": "docs/F30_Otrosi_No1_y_Anexo_Tecnico_v1.1.pdf", "f31": "docs/F31_Solicitud_y_justificacion_Otrosi_No1.pdf", "f32": "docs/F32_Informe_de_supervision_cuota_1.pdf", "f33": "docs/F33_Informe_de_gestion_Enruta_2026-12-14.pdf", "f34": "docs/F34_Facturas_FEV10604_y_FEV10605.pdf", "f35": "docs/F35_Extractos_y_balance_noviembre_2026.pdf", "f37": "docs/F37_Polizas_Anexo_1_Enruta_y_ESU.pdf", "f38": "docs/F38_GEOSOLUCIONES_polizas_y_aprobacion.pdf", "f40": "docs/F40_Oficios_descuentos_del_giro.pdf", "f41": "docs/F41_Fichas_items_no_previstos.pdf", "f42": "docs/F42_Traslado_Bienes_y_Servicios_y_respuesta.pdf"};
+  const EXT = { f19: 'https://www.esucontratacion.com/procesos/view/2941', f21: 'https://www.datos.gov.co/d/jbjy-vk9h' };
+  const openDoc = (a, k, pg) => {
+    let url = DOCS[k];
+    if (url) { const n = (pg.match(/\d+/) || [])[0]; if (n) url += '#page=' + n; }
+    else url = EXT[k];
+    if (!url) return;
+    a.href = url;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.dataset.drive = 'doc';
+    a.title = 'Abrir la fuente ' + k.toUpperCase() + (pg ? ', ' + pg : '') + ', en una pestaña nueva';
+  };
   document.querySelectorAll('a.src[href^="#f"]').forEach(a => {
     const k = a.getAttribute('href').slice(1);
     const txt = a.textContent;
@@ -779,8 +792,8 @@ html { scroll-behavior: smooth; }
     else if (txt.indexOf('solicitud') !== -1) p = null;
     else if (k === 'f7') p = dacp(a);
     else p = MAP[k] || null;
-    if (!p) return;
     const m = txt.match(/pp?\. [\d–, ]+/);
+    if (!p) { openDoc(a, k, m ? m[0].trim() : ''); return; }
     open(a, p, m ? m[0].trim() : '');
   });
   Object.keys(LIST).forEach(k => {
@@ -794,6 +807,19 @@ html { scroll-behavior: smooth; }
       a.textContent = P[p][1].split(' – ')[0] + ' ↗';
       box.appendChild(a);
     });
+    li.lastElementChild.appendChild(box);
+  });
+  Object.keys(DOCS).forEach(k => {
+    const li = document.getElementById(k);
+    if (!li || !li.lastElementChild) return;
+    const box = document.createElement('span');
+    box.className = 'open';
+    const a = document.createElement('a');
+    a.href = DOCS[k];
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.textContent = 'Abrir documento ↗';
+    box.appendChild(a);
     li.lastElementChild.appendChild(box);
   });
 }
